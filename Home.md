@@ -1,6 +1,4 @@
-Welcome to the nwg-shell wiki!
-
-
+How to set up nwg-shell on minimal Arch Linux install in several simple steps:
 
 ## Installation
 
