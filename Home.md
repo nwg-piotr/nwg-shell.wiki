@@ -56,3 +56,36 @@ Welcome to the nwg-shell wiki!
 'chromium: suggested web browser'
 'mousepad: suggested text editor'
 'thunar: suggested file manager'
+
+## Installation
+
+1. [Download](https://archlinux.org/download) Arch Linux ISO, boot from it.
+2. Run guided installation with `archinstall`. Remember to:
+- select **PulseAudio** as your sound system
+- select **NetWorkManager** as your connection manager
+3. Reboot
+4. Enable **NetworkManager.service**:
+```
+systemctl enable NetworkManager.service
+systemctl start NetworkManager.service
+```
+5. Add yourself to the `video` group, for the brightness control to work:
+```
+sudo usermod -aG video $USER
+```
+6. Create either `~/.bin/` or `~/.local/bin/` folder, and [add it to the `$PATH` environment variable globally](https://wiki.archlinux.org/title/environment_variables#Globally).
+7. Reboot
+8. Set up baph - [Basic AUR Package Helper](https://bitbucket.org/natemaia/baph):
+```
+git clone https://bitbucket.org/natemaia/baph.git
+cd baph
+sudo make install
+```
+9. Install the nwg-shell [AUR] package. It will pull all the necessary dependencies:
+```
+baph -inN nwg-shell
+```
+10. Install configs and style sheets with:
+```
+nwg-shell-installer -a
+```
