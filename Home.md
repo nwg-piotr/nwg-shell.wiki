@@ -60,9 +60,13 @@ Welcome to the nwg-shell wiki!
 ## Installation
 
 1. [Download](https://archlinux.org/download) Arch Linux ISO, boot from it.
-2. Run guided installation with `archinstall`. Remember to:
+2. Run [guided installation](https://wiki.archlinux.org/title/Archinstall) with `archinstall`. Remember to:
 - select **PulseAudio** as your sound system
 - select **NetWorkManager** as your connection manager
+- optionally install recommended web browser, text editor and file manager, when asked about installing additional packages:
+```
+pacman -S chromium mousepad thunar
+```
 3. Reboot
 4. Enable **NetworkManager.service**:
 ```
@@ -81,6 +85,8 @@ git clone https://bitbucket.org/natemaia/baph.git
 cd baph
 sudo make install
 ```
+_You may use whatever AUR helper you like, but the Arch update notification icon (a predefined nwg-panel executor) relies on baph. baph is cool, anyway._
+
 9. Install the nwg-shell [AUR] package. It will pull all the necessary dependencies:
 ```
 baph -inN nwg-shell
