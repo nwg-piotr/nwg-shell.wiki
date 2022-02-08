@@ -20,7 +20,7 @@ systemctl start NetworkManager.service
 ```
 sudo usermod -aG video $USER
 ```
-6. Create either `~/.bin/` or `~/.local/bin/` folder, and [add it to the `$PATH` environment variable globally](https://wiki.archlinux.org/title/environment_variables#Globally).
+6. Create either `~/bin/` or `~/.local/bin/` folder, and [add it to the `$PATH` environment variable globally](https://wiki.archlinux.org/title/environment_variables#Globally).
 7. Reboot
 8. Set up baph - [Basic AUR Package Helper](https://bitbucket.org/natemaia/baph):
 ```
