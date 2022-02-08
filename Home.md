@@ -28,7 +28,7 @@ git clone https://bitbucket.org/natemaia/baph.git
 cd baph
 sudo make install
 ```
-_You may use whatever AUR helper you like, but the Arch update notification icon (a predefined nwg-panel executor) relies on baph. baph is cool, anyway._
+_You may use whatever AUR helper you like, but the Arch update notification icon (a preinstalled nwg-panel executor) relies on baph. baph is cool, anyway._
 
 9. Install the nwg-shell [AUR] package. It will pull all the necessary dependencies:
 ```
