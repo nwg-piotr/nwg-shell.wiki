@@ -1,6 +1,49 @@
 Welcome to the nwg-shell wiki!
 
+
+
+## Installation
+
+1. [Download](https://archlinux.org/download) Arch Linux ISO, boot from it.
+2. Run [guided installation](https://wiki.archlinux.org/title/Archinstall) with `archinstall`. Remember to:
+- select **PulseAudio** as your sound system
+- select **NetWorkManager** as your connection manager
+- optionally install recommended web browser, text editor and file manager, when asked about installing additional packages:
+```
+pacman -S chromium mousepad thunar
+```
+3. Reboot
+4. Enable **NetworkManager.service**:
+```
+systemctl enable NetworkManager.service
+systemctl start NetworkManager.service
+```
+5. Add yourself to the `video` group, for the brightness control to work:
+```
+sudo usermod -aG video $USER
+```
+6. Create either `~/.bin/` or `~/.local/bin/` folder, and [add it to the `$PATH` environment variable globally](https://wiki.archlinux.org/title/environment_variables#Globally).
+7. Reboot
+8. Set up baph - [Basic AUR Package Helper](https://bitbucket.org/natemaia/baph):
+```
+git clone https://bitbucket.org/natemaia/baph.git
+cd baph
+sudo make install
+```
+_You may use whatever AUR helper you like, but the Arch update notification icon (a predefined nwg-panel executor) relies on baph. baph is cool, anyway._
+
+9. Install the nwg-shell [AUR] package. It will pull all the necessary dependencies:
+```
+baph -inN nwg-shell
+```
+10. Install configs and style sheets with:
+```
+nwg-shell-installer -a
+```
+
 ## Dependencies
+
+Just to let you know. If all above went well, you should already have them all installed.
 
 ### Arch Linux repositories
 
@@ -56,42 +99,3 @@ Welcome to the nwg-shell wiki!
 'chromium: suggested web browser'
 'mousepad: suggested text editor'
 'thunar: suggested file manager'
-
-## Installation
-
-1. [Download](https://archlinux.org/download) Arch Linux ISO, boot from it.
-2. Run [guided installation](https://wiki.archlinux.org/title/Archinstall) with `archinstall`. Remember to:
-- select **PulseAudio** as your sound system
-- select **NetWorkManager** as your connection manager
-- optionally install recommended web browser, text editor and file manager, when asked about installing additional packages:
-```
-pacman -S chromium mousepad thunar
-```
-3. Reboot
-4. Enable **NetworkManager.service**:
-```
-systemctl enable NetworkManager.service
-systemctl start NetworkManager.service
-```
-5. Add yourself to the `video` group, for the brightness control to work:
-```
-sudo usermod -aG video $USER
-```
-6. Create either `~/.bin/` or `~/.local/bin/` folder, and [add it to the `$PATH` environment variable globally](https://wiki.archlinux.org/title/environment_variables#Globally).
-7. Reboot
-8. Set up baph - [Basic AUR Package Helper](https://bitbucket.org/natemaia/baph):
-```
-git clone https://bitbucket.org/natemaia/baph.git
-cd baph
-sudo make install
-```
-_You may use whatever AUR helper you like, but the Arch update notification icon (a predefined nwg-panel executor) relies on baph. baph is cool, anyway._
-
-9. Install the nwg-shell [AUR] package. It will pull all the necessary dependencies:
-```
-baph -inN nwg-shell
-```
-10. Install configs and style sheets with:
-```
-nwg-shell-installer -a
-```
