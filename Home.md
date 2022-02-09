@@ -6,7 +6,7 @@ _NOTE: this guide does not cover all the Arch Linux installation and post-instal
 
 1. [Download](https://archlinux.org/download) Arch Linux ISO, boot from it.
 2. Run [guided installation](https://wiki.archlinux.org/title/Archinstall) with `archinstall`. Select `1: minimal` pre-programmed profile. Or you may choose `0: desktop` profile and select `sway` as the environment, to speed things up a bit. In any of above cases remember to:
-- (optionally) install recommended web browser, text editor, file manager (and `nano` in case you hate `vi`), when asked about additional packages to install:
+- (optionally) install recommended (or some other) web browser, text editor, file manager (and `nano` in case you hate `vi`), when asked about additional packages to install:
 ```
 chromium mousepad thunar nano
 ```
