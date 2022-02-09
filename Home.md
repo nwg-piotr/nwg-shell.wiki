@@ -20,14 +20,17 @@ systemctl start NetworkManager.service
 sudo usermod -aG video $USER
 ```
 6. Create either `~/bin/` or `~/.local/bin/` folder, and [add it to the `$PATH` environment variable globally](https://wiki.archlinux.org/title/environment_variables#Globally), e.g. like this:
+- `mkdir bin`
 - `sudo nano /etc/profile`
 - append this to the file content:
+
 ```text
 if [[ $UID -ge 1000 && -d $HOME/bin && -z $(echo $PATH | grep -o $HOME/bin) ]]
 then
     export PATH="${PATH}:$HOME/bin"
 fi
 ```
+
 7. **Reboot**
 8. Install `git`, `man-db` and `vi` packages, then set up baph - [Basic AUR Package Helper](https://bitbucket.org/natemaia/baph):
 ```
