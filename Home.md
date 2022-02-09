@@ -48,16 +48,13 @@ Just to let you know. If all above went well, you should already have them all i
 
 ### Arch Linux repositories
 
-'base-devel' 
 'foot' 
-'git' 
 'gnome-themes-extra' 
 'grim' 
 'jq' 
 'libappindicator-gtk3' 
 'light' 
 'lxappearance' 
-'man-db' 
 'noto-fonts' 
 'pacman-contrib' 
 'papirus-icon-theme' 
@@ -69,7 +66,6 @@ Just to let you know. If all above went well, you should already have them all i
 'sway' 
 'swayidle' 
 'swaylock' 
-'vi'
 'wl-clipboard' 
 'xorg-xwayland'
 
