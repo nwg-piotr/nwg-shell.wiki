@@ -49,7 +49,11 @@ baph -inN nwg-shell
 nwg-shell-installer -a
 ```
 
-11. Reboot, login and type `sway` at the command prompt. You should see the nwg-shell settings window now. Review them, apply and enjoy.
+11. Reboot, login and type `sway` at the command prompt. You should see the nwg-shell settings window now. 
+
+![nwg-shell-config window](https://raw.githubusercontent.com/nwg-piotr/nwg-shell-resources/master/images/nwg-shell/nwg-shell-config-window.png)
+
+12. Review the settings. Pay attention if the **Terminal**, **File manager** and **Text editor** fields contain proper values. If you were connected to the web on first run, the latitude and longitude value in the Night light settings should reflect your timezone settings. Otherwise the will point to `Europe/Warsaw`. Set you keyboard language it's not `us`. **Remember to press apply**. Enjoy.
 
 ## Dependencies
 
