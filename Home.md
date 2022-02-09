@@ -59,7 +59,7 @@ nwg-shell-installer -a
 
 ## Dependencies
 
-Just to let you know. If all above went well, you should already have them all installed.
+Just to let you know. If all above went well, you should already have them installed.
 
 **Arch Linux repositories**
 
