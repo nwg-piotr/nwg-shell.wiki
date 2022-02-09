@@ -10,7 +10,7 @@ How to set up nwg-shell on minimal Arch Linux install in several simple steps:
 chromium mousepad thunar nano
 ```
 - select **NetworkManager** as your network interface
-3. Reboot
+3. Reboot & and login as the user you created
 4. Enable **NetworkManager.service**:
 ```
 systemctl enable NetworkManager.service
