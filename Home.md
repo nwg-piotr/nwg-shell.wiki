@@ -3,7 +3,7 @@ How to set up nwg-shell on minimal Arch Linux install in several simple steps:
 ## Installation
 
 1. [Download](https://archlinux.org/download) Arch Linux ISO, boot from it.
-2. Run [guided installation](https://wiki.archlinux.org/title/Archinstall) with `archinstall`. Select `1: minimal` pre-programmed profile. Alternatively you may choose `0: desktop` profile and select `sway` as the environment. Remember to:
+2. Run [guided installation](https://wiki.archlinux.org/title/Archinstall) with `archinstall`. Select `1: minimal` pre-programmed profile. Or you may choose `0: desktop` profile and select `sway` as the environment, to speed things up a bit. In any of above cases remember to:
 - (optionally) install recommended web browser, text editor, file manager (and `nano` in case you hate `vi`), when asked about additional packages to install:
 ```
 chromium mousepad thunar nano
@@ -55,7 +55,7 @@ nwg-shell-installer -a
 
 Just to let you know. If all above went well, you should already have them all installed.
 
-### Arch Linux repositories
+**Arch Linux repositories**
 
 'foot' 
 'gnome-themes-extra' 
@@ -78,7 +78,7 @@ Just to let you know. If all above went well, you should already have them all i
 'wl-clipboard' 
 'xorg-xwayland'
 
-### AUR
+**AUR**
 
 'autotiling' 
 'azote' 
@@ -95,12 +95,12 @@ Just to let you know. If all above went well, you should already have them all i
 'wdisplays' 
 'wlsunset'
 
-### make
+**make**
 
 'python-setuptools' 
 'python-wheel'
 
-### optional
+**optional**
 
 'chromium: suggested web browser' 
 'mousepad: suggested text editor' 
