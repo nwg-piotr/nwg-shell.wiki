@@ -94,6 +94,7 @@ Just to let you know. If all above went well, you should already have them all i
 
 ### optional
 
-'chromium: suggested web browser'
-'mousepad: suggested text editor'
-'thunar: suggested file manager'
+'chromium: suggested web browser' 
+'mousepad: suggested text editor' 
+'thunar: suggested file manager' 
+'nano: in case you hate vi'
