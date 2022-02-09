@@ -22,7 +22,7 @@ sudo usermod -aG video $USER
 ```
 6. Create either `~/bin/` or `~/.local/bin/` folder, and [add it to the `$PATH` environment variable globally](https://wiki.archlinux.org/title/environment_variables#Globally).
 7. Reboot
-8. Install the `git` package and set up baph - [Basic AUR Package Helper](https://bitbucket.org/natemaia/baph):
+8. Install `git`, `man-db` and `vi` packages, then set up baph - [Basic AUR Package Helper](https://bitbucket.org/natemaia/baph):
 ```
 sudo pacman -S git
 git clone https://bitbucket.org/natemaia/baph.git
