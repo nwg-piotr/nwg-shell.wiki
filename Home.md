@@ -3,7 +3,7 @@ How to set up nwg-shell on minimal Arch Linux install in several simple steps:
 ## Installation
 
 1. [Download](https://archlinux.org/download) Arch Linux ISO, boot from it.
-2. Run [guided installation](https://wiki.archlinux.org/title/Archinstall) with `archinstall`. Select `1: minimal` pre-programmed profile. Remember to:
+2. Run [guided installation](https://wiki.archlinux.org/title/Archinstall) with `archinstall`. Select `1: minimal` pre-programmed profile. Alternatively you may choose `0: desktop` profile and select `sway` as the environment. Remember to:
 - (optionally) install recommended web browser, text editor, file manager (and `nano` in case you hate `vi`), when asked about additional packages to install:
 ```
 chromium mousepad thunar nano
