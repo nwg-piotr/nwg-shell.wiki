@@ -3,7 +3,7 @@ How to set up nwg-shell on minimal Arch Linux install in several simple steps:
 ## Installation
 
 1. [Download](https://archlinux.org/download) Arch Linux ISO, boot from it.
-2. Run [guided installation](https://wiki.archlinux.org/title/Archinstall) with `archinstall`. Remember to:
+2. Run [guided installation](https://wiki.archlinux.org/title/Archinstall) with `archinstall`. Select `1: minimal` pre-programmed profile. Remember to:
 - select **PulseAudio** as your sound system
 - select **NetworkManager** as your connection manager
 - optionally install recommended web browser, text editor, file manager (and `nano` in case you hate `vi`), when asked about installing additional packages:
