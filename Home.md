@@ -4,14 +4,13 @@ How to set up nwg-shell on minimal Arch Linux install in several simple steps:
 
 1. [Download](https://archlinux.org/download) Arch Linux ISO, boot from it.
 2. Run [guided installation](https://wiki.archlinux.org/title/Archinstall) with `archinstall`. Select `1: minimal` pre-programmed profile. Remember to:
-- choose **PulseAudio** as your audio server
-- optionally install recommended web browser, text editor, file manager (and `nano` in case you hate `vi`), when asked about additional packages to install:
+- (optionally) install recommended web browser, text editor, file manager (and `nano` in case you hate `vi`), when asked about additional packages to install:
 ```
 chromium mousepad thunar nano
 ```
 - select **NetworkManager** as your network interface
 3. Reboot & and login as the user you created
-4. Enable **NetworkManager.service**:
+4. Enable **NetworkManager.service** (on `minimal` installation profile only):
 ```
 systemctl enable NetworkManager.service
 systemctl start NetworkManager.service
@@ -21,10 +20,10 @@ systemctl start NetworkManager.service
 sudo usermod -aG video $USER
 ```
 6. Create either `~/bin/` or `~/.local/bin/` folder, and [add it to the `$PATH` environment variable globally](https://wiki.archlinux.org/title/environment_variables#Globally).
-7. Reboot
+7. **Reboot**
 8. Install `git`, `man-db` and `vi` packages, then set up baph - [Basic AUR Package Helper](https://bitbucket.org/natemaia/baph):
 ```
-sudo pacman -S git
+sudo pacman -S git man-db vi
 git clone https://bitbucket.org/natemaia/baph.git
 cd baph
 sudo make install
