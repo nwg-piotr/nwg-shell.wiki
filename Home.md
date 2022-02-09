@@ -81,7 +81,7 @@ Just to let you know. If all above went well, you should already have them all i
 'nwg-bar-bin' 
 'nwg-dock-bin' 
 'nwg-drawer-bin' 
-'nwg-menu' 
+'nwg-menu-bin' 
 'nwg-panel' 
 'nwg-shell-config' 
 'nwg-wrapper' 
