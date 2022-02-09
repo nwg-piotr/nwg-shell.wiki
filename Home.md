@@ -10,7 +10,7 @@ chromium mousepad thunar nano
 ```
 - select **NetworkManager** as your network interface
 3. Reboot & and login as the user you created.
-4. Enable **NetworkManager.service** (on `minimal` installation profile only):
+4. Enable **NetworkManager.service** (on `0: desktop` profile -> `sway` it should be already done for you):
 ```
 systemctl enable NetworkManager.service
 systemctl start NetworkManager.service
