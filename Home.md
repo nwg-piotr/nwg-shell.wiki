@@ -51,7 +51,7 @@ baph -inN nwg-shell
 nwg-shell-installer -a
 ```
 
-11. Reboot, login and type `sway` at the command prompt. You should see the nwg-shell settings window now. 
+11. Type `sway` at the command prompt. You should see the nwg-shell settings window now:
 
 ![nwg-shell-config window](https://raw.githubusercontent.com/nwg-piotr/nwg-shell-resources/master/images/nwg-shell/nwg-shell-config-window.png)
 
