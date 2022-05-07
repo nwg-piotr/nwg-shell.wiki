@@ -60,8 +60,7 @@ nwg-shell-installer -a
 
 16. Type `sway` at the command prompt. You should see the nwg-shell settings window now:
 
-![2022-05-08-004823_screenshot](https://user-images.githubusercontent.com/20579136/167274319-e0afb2c2-7839-4523-8d24-f1aaabe29755.png)
-
+![2022-05-08-005239_screenshot](https://user-images.githubusercontent.com/20579136/167274409-cae5faad-e0a3-4fbf-b144-9f5ae7e79148.png)
 
 17. Review the 'Applications' settings. If you were connected to the web on first run, the latitude and longitude value in the **Night light** settings should reflect your timezone settings. Otherwise you may need to press the 'Calculate Lat/Long' button. Set you keyboard language if it's not `us`. **Remember to press apply**. Enjoy.
 
