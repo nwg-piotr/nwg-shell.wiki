@@ -60,9 +60,9 @@ nwg-shell-installer -a
 
 16. Type `sway` at the command prompt. You should see the nwg-shell settings window now:
 
-![nwg-shell-config window](https://raw.githubusercontent.com/nwg-piotr/nwg-shell-resources/master/images/nwg-shell/nwg-shell-config-window.png)
+![2022-05-08-002256_screenshot](https://user-images.githubusercontent.com/20579136/167273680-8be6e2bb-9811-4ac0-812f-50bb924994aa.png)
 
-17. Review the settings. Pay attention if the **Terminal**, **File manager** and **Text editor** fields contain proper values. If you were connected to the web on first run, the latitude and longitude value in the **Night light** settings should reflect your timezone settings. Otherwise the will point to `Europe/Warsaw`. Set you keyboard language it's not `us`. **Remember to press apply**. Enjoy.
+17. Review the 'Applications` settings. If you were connected to the web on first run, the latitude and longitude value in the **Night light** settings should reflect your timezone settings. Otherwise you may need to press the 'Calculate Lat/Long' button. Set you keyboard language if it's not `us`. **Remember to press apply**. Enjoy.
 
 ## Dependencies
 
@@ -76,7 +76,6 @@ Just to let you know. If all above went well, you should already have them insta
 'jq' 
 'libappindicator-gtk3' 
 'light' 
-'lxappearance' 
 'noto-fonts' 
 'pacman-contrib' 
 'papirus-icon-theme' 
@@ -96,16 +95,17 @@ Just to let you know. If all above went well, you should already have them insta
 'autotiling' 
 'azote' 
 'gopsuinfo' 
-'nwg-bar-bin' 
+'nwg-bar-bin'
+'nwg-displays' 
 'nwg-dock-bin' 
-'nwg-drawer-bin' 
+'nwg-drawer-bin'
+'nwg-look-bin'
 'nwg-menu-bin' 
 'nwg-panel' 
 'nwg-shell-config' 
 'nwg-wrapper' 
 'python-dasbus' 
 'swaync' 
-'wdisplays' 
 'wlsunset'
 
 **make**
