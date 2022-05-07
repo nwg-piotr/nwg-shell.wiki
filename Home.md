@@ -62,7 +62,7 @@ nwg-shell-installer -a
 
 ![2022-05-08-002256_screenshot](https://user-images.githubusercontent.com/20579136/167273680-8be6e2bb-9811-4ac0-812f-50bb924994aa.png)
 
-17. Review the 'Applications` settings. If you were connected to the web on first run, the latitude and longitude value in the **Night light** settings should reflect your timezone settings. Otherwise you may need to press the 'Calculate Lat/Long' button. Set you keyboard language if it's not `us`. **Remember to press apply**. Enjoy.
+17. Review the 'Applications' settings. If you were connected to the web on first run, the latitude and longitude value in the **Night light** settings should reflect your timezone settings. Otherwise you may need to press the 'Calculate Lat/Long' button. Set you keyboard language if it's not `us`. **Remember to press apply**. Enjoy.
 
 ## Dependencies
 
