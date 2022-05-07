@@ -4,6 +4,8 @@ _NOTE: this guide does not cover all the Arch Linux installation and post-instal
 
 ## Installation
 
+It's going to take about 30 minutes.
+
 1. [Download](https://archlinux.org/download) Arch Linux ISO, boot from it.
 2. Run [guided installation](https://wiki.archlinux.org/title/Archinstall) with `archinstall`. 
 3. Specify profile -> desktop -> sway. 
@@ -11,13 +13,22 @@ _NOTE: this guide does not cover all the Arch Linux installation and post-instal
 ```
 chromium mousepad thunar nano
 ```
-5. Configure network -> Use NetworkManager
-6. Reboot & and login as the user you created.
-7. Add yourself to the `video` group, for the brightness control to work:
+5. Select audio -> pipewire or pulseaudio
+6. Configure network -> Use NetworkManager
+7. Reboot & and login as the user you created.
+8. Add yourself to the `video` group, for the brightness control to work:
 ```
 sudo usermod -aG video $USER
 ```
-8. Create either `~/bin/` or `~/.local/bin/` folder, and [add it to the `$PATH` environment variable globally](https://wiki.archlinux.org/title/environment_variables#Globally), e.g. like this:
+9. [Set the system locale](https://wiki.archlinux.org/title/locale#Setting_the_system_locale)
+10. Install xdg-user-dirs, update:
+
+```
+sudo pacman -S xdg-user-dirs
+xdg-user-dirs-update
+```
+
+11. Create either `~/bin/` or `~/.local/bin/` folder, and [add it to the `$PATH` environment variable globally](https://wiki.archlinux.org/title/environment_variables#Globally), e.g. like this:
 - `mkdir ~/bin`
 - `sudo nano /etc/profile`, append this to the file content:
 
@@ -28,8 +39,8 @@ then
 fi
 ```
 
-9. **Reboot**
-10. Install `git`, `man-db` and `vi` packages, then set up baph - [Basic AUR Package Helper](https://bitbucket.org/natemaia/baph):
+12. **Reboot**
+13. Install `git`, `man-db` and `vi` packages, then set up baph - [Basic AUR Package Helper](https://bitbucket.org/natemaia/baph):
 ```
 sudo pacman -S git man-db vi
 git clone https://bitbucket.org/natemaia/baph.git
@@ -38,20 +49,20 @@ sudo make install
 ```
 _You may use whatever AUR helper you like, but the Arch update notification icon (a preinstalled nwg-panel executor) relies on baph. baph is cool, anyway._
 
-11. Install the nwg-shell [AUR] package. It will pull all the necessary dependencies:
+14. Install the nwg-shell [AUR] package. It will pull all the necessary dependencies:
 ```
 baph -inN nwg-shell
 ```
-12. Install configs and style sheets with:
+15. Install configs and style sheets with:
 ```
 nwg-shell-installer -a
 ```
 
-13. Type `sway` at the command prompt. You should see the nwg-shell settings window now:
+16. Type `sway` at the command prompt. You should see the nwg-shell settings window now:
 
 ![nwg-shell-config window](https://raw.githubusercontent.com/nwg-piotr/nwg-shell-resources/master/images/nwg-shell/nwg-shell-config-window.png)
 
-14. Review the settings. Pay attention if the **Terminal**, **File manager** and **Text editor** fields contain proper values. If you were connected to the web on first run, the latitude and longitude value in the **Night light** settings should reflect your timezone settings. Otherwise the will point to `Europe/Warsaw`. Set you keyboard language it's not `us`. **Remember to press apply**. Enjoy.
+17. Review the settings. Pay attention if the **Terminal**, **File manager** and **Text editor** fields contain proper values. If you were connected to the web on first run, the latitude and longitude value in the **Night light** settings should reflect your timezone settings. Otherwise the will point to `Europe/Warsaw`. Set you keyboard language it's not `us`. **Remember to press apply**. Enjoy.
 
 ## Dependencies
 
