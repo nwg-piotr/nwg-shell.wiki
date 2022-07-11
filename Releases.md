@@ -4,6 +4,8 @@ Added Idle & Locks screen configuration tab:
 
 ![image](https://user-images.githubusercontent.com/20579136/178376627-aad63b58-3405-4046-abe7-f919662d90fe.png)
 
+**Hint**: use the `nwg-lock` command system-wide (well, wlroots only) to lock screen with the locker and background defined in this tab.
+
 ## Current users note
 
 Please **remove 'swayidle'** from your `~/.config/sway/config` file! On fresh installations it'll be already removed.
