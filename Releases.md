@@ -4,7 +4,7 @@ Added Idle & Locks screen configuration tab:
 
 ![image](https://user-images.githubusercontent.com/20579136/178376627-aad63b58-3405-4046-abe7-f919662d90fe.png)
 
-## Current users
+## Current users note
 
 Please **remove 'swayidle'** from your `~/.config/sway/config` file! On fresh installations it'll be already removed.
 
