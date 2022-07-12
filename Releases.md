@@ -2,9 +2,9 @@
 
 Added Idle & Locks screen configuration tab. You may use either `swaylock` or `gtklock` as the locker and either local or Unsplash random images as the background. Of course you may also opt-out, by unchecking the "Use these settings" box and leave everything the old way.
 
-![image](https://user-images.githubusercontent.com/20579136/178376627-aad63b58-3405-4046-abe7-f919662d90fe.png)
-
 **Hint**: use the `nwg-lock` command system-wide (well, wlroots only) to lock screen with the locker and background defined in this tab.
+
+![image](https://user-images.githubusercontent.com/20579136/178376627-aad63b58-3405-4046-abe7-f919662d90fe.png)
 
 ## Current users note
 
