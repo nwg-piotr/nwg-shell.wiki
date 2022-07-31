@@ -9,7 +9,7 @@ It's going to take about 30 minutes.
 1. [Download](https://archlinux.org/download) Arch Linux ISO, boot from it.
 2. Run [guided installation](https://wiki.archlinux.org/title/Archinstall) with `archinstall`. As for July 2022, you may encounter the `archlinux-keyring`-related issue. See [this post](https://www.reddit.com/r/archlinux/comments/wbroq8/archinstall_error_on_updating_keyring/?utm_source=share&utm_medium=web2x&context=3).
 3. Specify profile -> desktop -> sway. 
-4. Install recommended (or some other) web browser, text editor, file manager (and `nano` in case you hate `vi`), when asked about additional packages to install:
+4. Install recommended (or some other) web browser, text editor, file manager (and `nano` in case you hate `vi`).
 ```
 chromium mousepad thunar nano
 ```
@@ -20,15 +20,14 @@ chromium mousepad thunar nano
 ```
 sudo usermod -aG video $USER
 ```
-9. [Set the system locale](https://wiki.archlinux.org/title/locale#Setting_the_system_locale)
-10. Install xdg-user-dirs, update:
+9. Install xdg-user-dirs, update:
 
 ```
 sudo pacman -S xdg-user-dirs
 xdg-user-dirs-update
 ```
 
-11. Create either `~/bin/` or `~/.local/bin/` folder, and [add it to the `$PATH` environment variable globally](https://wiki.archlinux.org/title/environment_variables#Globally), e.g. like this:
+10. Create either `~/bin/` or `~/.local/bin/` folder, and [add it to the `$PATH` environment variable globally](https://wiki.archlinux.org/title/environment_variables#Globally), e.g. like this:
 - `mkdir ~/bin`
 - `sudo nano /etc/profile`, append this to the file content:
 
@@ -39,8 +38,8 @@ then
 fi
 ```
 
-12. **Reboot**
-13. Install `git`, `man-db` and `vi` packages, then set up baph - [Basic AUR Package Helper](https://bitbucket.org/natemaia/baph):
+11. **Reboot**
+12. Install `git`, `man-db` and `vi` packages, then set up baph - [Basic AUR Package Helper](https://bitbucket.org/natemaia/baph):
 ```
 sudo pacman -S git man-db vi
 git clone https://bitbucket.org/natemaia/baph.git
@@ -49,20 +48,20 @@ sudo make install
 ```
 _You may use whatever AUR helper you like, but the Arch update notification icon (a preinstalled nwg-panel executor) relies on baph. baph is cool, anyway._
 
-14. Install the nwg-shell [AUR] package. It will pull all the necessary dependencies:
+13. Install the nwg-shell [AUR] package. It will pull all the necessary dependencies:
 ```
 baph -inN nwg-shell
 ```
-15. Install configs and style sheets with:
+14. Install configs and style sheets with:
 ```
 nwg-shell-installer -a
 ```
 
-16. Type `sway` at the command prompt. You should see the nwg-shell settings window now:
+15. Type `sway` at the command prompt. You should see the nwg-shell settings window now:
 
 ![2022-05-08-005239_screenshot](https://user-images.githubusercontent.com/20579136/167274409-cae5faad-e0a3-4fbf-b144-9f5ae7e79148.png)
 
-17. Review the 'Applications' settings. If you were connected to the web on first run, the latitude and longitude value in the **Night light** settings should reflect your timezone settings. Otherwise you may need to press the 'Calculate Lat/Long' button. Set you keyboard language if it's not `us`. **Remember to press apply**. Enjoy.
+16. Review the 'Applications' settings. If you were connected to the web on first run, the latitude and longitude value in the **Night light** settings should reflect your timezone settings. Otherwise you may need to press the 'Calculate Lat/Long' button. Set you keyboard language if it's not `us`. **Remember to press apply**. Enjoy.
 
 ## Dependencies
 
