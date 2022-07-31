@@ -1,6 +1,6 @@
 **How to set up nwg-shell on minimal Arch Linux install in several simple steps:**
 
-_NOTE: this guide does not cover all the Arch Linux installation and post-installation steps (e.g. [setting the system locale](https://wiki.archlinux.org/title/locale#Setting_the_system_locale) or [creating XDG user directories](https://wiki.archlinux.org/title/XDG_user_directories#Creating_custom_directories)). That's why The Lord gave us [ArchWiki](https://wiki.archlinux.org/)._
+_NOTE: this guide does not cover all the Arch Linux installation and post-installation steps. That's why The Lord gave us [ArchWiki](https://wiki.archlinux.org/)._
 
 ## Installation
 
