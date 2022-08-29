@@ -7,7 +7,7 @@ _NOTE: this guide does not cover all the Arch Linux installation and post-instal
 It's going to take about 30 minutes.
 
 1. [Download](https://archlinux.org/download) Arch Linux ISO, boot from it.
-2. Run [guided installation](https://wiki.archlinux.org/title/Archinstall) with `archinstall`.(https://www.reddit.com/r/archlinux/comments/wbroq8/archinstall_error_on_updating_keyring/?utm_source=share&utm_medium=web2x&context=3).
+2. Run [guided installation](https://wiki.archlinux.org/title/Archinstall) with `archinstall`.
 3. Specify profile -> desktop -> sway. 
 4. Install recommended (or some other) web browser, text editor, file manager (and `nano` in case you hate `vi`).
 ```
