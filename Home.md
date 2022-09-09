@@ -9,33 +9,26 @@ It's going to take about 30 minutes.
 1. [Download](https://archlinux.org/download) Arch Linux ISO, boot from it.
 2. Run [guided installation](https://wiki.archlinux.org/title/Archinstall) with `archinstall`.
 3. Specify profile -> desktop -> sway. 
-4. Install recommended (or some other) web browser, text editor, file manager (and `nano` in case you hate `vi`).
+5. Select audio -> pipewire or pulseaudio.
+6. Configure network -> Use NetworkManager.
+7. Install recommended (or some other) web browser, text editor, file manager (and `nano` in case you hate `vi`).
+
 ```
 chromium mousepad thunar nano
 ```
-5. Select audio -> pipewire or pulseaudio
-6. Configure network -> Use NetworkManager
-7. Reboot & and login as the user you created.
-8. Add yourself to the `video` group, for the brightness control to work:
+
+8. **Reboot** & and login as the user you created.
+9. Add yourself to the `video` group, for the brightness control to work:
+
 ```
 sudo usermod -aG video $USER
 ```
-9. Install xdg-user-dirs, update:
+
+10. Install xdg-user-dirs, update:
 
 ```
 sudo pacman -S xdg-user-dirs
 xdg-user-dirs-update
-```
-
-10. Create either `~/bin/` or `~/.local/bin/` folder, and [add it to the `$PATH` environment variable globally](https://wiki.archlinux.org/title/environment_variables#Globally), e.g. like this:
-- `mkdir ~/bin`
-- `sudo nano /etc/profile`, append this to the file content:
-
-```text
-if [[ $UID -ge 1000 && -d $HOME/bin && -z $(echo $PATH | grep -o $HOME/bin) ]]
-then
-    export PATH="${PATH}:$HOME/bin"
-fi
 ```
 
 11. **Reboot**
