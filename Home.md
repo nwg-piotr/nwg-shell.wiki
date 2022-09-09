@@ -1,4 +1,4 @@
-**How to set up nwg-shell on minimal Arch Linux install in several simple steps** (last tested with [archlinux-2022.09.03-x86_64.iso](https://mirror.aarnet.edu.au/pub/archlinux/iso/2022.09.03/archlinux-2022.09.03-x86_64.iso)):
+**How to set up nwg-shell on minimal Arch Linux install in several simple steps** (last tested with `archlinux-2022.09.03-x86_64.iso`):
 
 _NOTE: this guide does not cover all the Arch Linux installation and post-installation steps. That's why The Lord gave us [ArchWiki](https://wiki.archlinux.org/)._
 
