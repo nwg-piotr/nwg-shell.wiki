@@ -9,30 +9,30 @@ It's going to take about 30 minutes.
 1. [Download](https://archlinux.org/download) Arch Linux ISO, boot from it.
 2. Run [guided installation](https://wiki.archlinux.org/title/Archinstall) with `archinstall`.
 3. Specify profile -> desktop -> sway. 
-5. Select audio -> pipewire or pulseaudio.
-6. Configure network -> Use NetworkManager.
-7. Install recommended (or some other) web browser, text editor, file manager (and `nano` in case you hate `vi`).
+4. Select audio -> pipewire or pulseaudio.
+5. Configure network -> Use NetworkManager.
+6. Install recommended (or some other) web browser, text editor, file manager (and `nano` in case you hate `vi`).
 
 ```
 chromium mousepad thunar nano
 ```
 
-8. **Reboot** & and login as the user you created.
-9. Add yourself to the `video` group, for the brightness control to work:
+7. **Reboot** & and login as the user you created.
+8. Add yourself to the `video` group, for the brightness control to work:
 
 ```
 sudo usermod -aG video $USER
 ```
 
-10. Install xdg-user-dirs, update:
+9. Install xdg-user-dirs, update:
 
 ```
 sudo pacman -S xdg-user-dirs
 xdg-user-dirs-update
 ```
 
-11. **Reboot**
-12. Install `git`, `man-db` and `vi` packages, then set up baph - [Basic AUR Package Helper](https://bitbucket.org/natemaia/baph):
+10. **Reboot**
+11. Install `git`, `man-db` and `vi` packages, then set up baph - [Basic AUR Package Helper](https://bitbucket.org/natemaia/baph):
 ```
 sudo pacman -S git man-db vi
 git clone https://bitbucket.org/natemaia/baph.git
@@ -41,20 +41,20 @@ sudo make install
 ```
 _You may use whatever AUR helper you like, but the Arch update notification icon (a preinstalled nwg-panel executor) relies on baph. baph is cool, anyway._
 
-13. Install the nwg-shell [AUR] package. It will pull all the necessary dependencies:
+12. Install the nwg-shell [AUR] package. It will pull all the necessary dependencies:
 ```
 baph -inN nwg-shell
 ```
-14. Install configs and style sheets with:
+13. Install configs and style sheets with:
 ```
 nwg-shell-installer -a
 ```
 
-15. Type `sway` at the command prompt. You should see the nwg-shell settings window now:
+14. Type `sway` at the command prompt. You should see the nwg-shell settings window now:
 
 ![2022-05-08-005239_screenshot](https://user-images.githubusercontent.com/20579136/167274409-cae5faad-e0a3-4fbf-b144-9f5ae7e79148.png)
 
-16. Review the 'Applications' settings. If you were connected to the web on first run, the latitude and longitude value in the **Night light** settings should reflect your timezone settings. Otherwise you may need to press the 'Calculate Lat/Long' button. Set you keyboard language if it's not `us`. **Remember to press apply**. Enjoy.
+15. Review the 'Applications' settings. If you were connected to the web on first run, the latitude and longitude value in the **Night light** settings should reflect your timezone settings. Otherwise you may need to press the 'Calculate Lat/Long' button. Set you keyboard language if it's not `us`. **Remember to press apply**. Enjoy.
 
 ## Dependencies
 
