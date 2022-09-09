@@ -70,7 +70,6 @@ Just to let you know. If all above went well, you should already have them insta
 'jq' 
 'libappindicator-gtk3' 
 'light' 
-'noto-fonts' 
 'pacman-contrib' 
 'papirus-icon-theme' 
 'playerctl' 
@@ -86,7 +85,6 @@ Just to let you know. If all above went well, you should already have them insta
 
 **AUR**
 
-'autotiling' 
 'azote' 
 'gopsuinfo' 
 'nwg-bar-bin'
@@ -97,7 +95,6 @@ Just to let you know. If all above went well, you should already have them insta
 'nwg-menu-bin' 
 'nwg-panel' 
 'nwg-shell-config' 
-'nwg-wrapper' 
 'python-dasbus' 
 'swaync' 
 'wlsunset'
@@ -113,3 +110,5 @@ Just to let you know. If all above went well, you should already have them insta
 'mousepad: suggested text editor' 
 'thunar: suggested file manager' 
 'nano: in case you hate vi'
+
+_NOTE: To speed up updates, you may want to keep `go` and `python-wheel` build dependencies installed on your system._
