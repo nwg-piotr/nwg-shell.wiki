@@ -10,7 +10,7 @@ It's going to take 25 minutes.
 
 1. [Download](https://archlinux.org/download) Arch Linux ISO, boot from it.
 2. Run [guided installation](https://wiki.archlinux.org/title/Archinstall) with `archinstall`.
-3. Specify profile -> desktop -> sway. 
+3. Specify profile -> desktop -> sway. _NOTE: probably any other profile will do the job, but for instance the i3 session comes with the lidhtdm display manager, that does not work with sway._
 4. Select audio -> pipewire or pulseaudio.
 5. Configure network -> Use NetworkManager.
 6. Install recommended (or some other) web browser, text editor, file manager (and `nano` in case you hate `vi`).
