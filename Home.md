@@ -6,8 +6,6 @@ _NOTE: this guide does not cover all the Arch Linux installation and post-instal
 
 ## Installation
 
-It's going to take about 20 minutes.
-
 1. [Download](https://archlinux.org/download) Arch Linux ISO, boot from it.
 2. Run [guided installation](https://wiki.archlinux.org/title/Archinstall) with `archinstall`.
 3. Specify profile -> desktop -> sway. _NOTE: probably any other profile will do the job, but for instance the i3 session comes with the lidhtdm display manager, that does not work with sway._
