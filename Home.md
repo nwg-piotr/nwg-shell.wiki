@@ -13,50 +13,49 @@ It's going to take 25 minutes.
 3. Specify profile -> desktop -> sway. _NOTE: probably any other profile will do the job, but for instance the i3 session comes with the lidhtdm display manager, that does not work with sway._
 4. Select audio -> pipewire or pulseaudio.
 5. Configure network -> Use NetworkManager.
-6. Install recommended (or some other) web browser, text editor, file manager (and `nano` in case you hate `vi`).
+6. **Reboot** & and login as the user you created.
 
-```
-chromium mousepad thunar nano
-```
+At this point you may eithe:
 
-7. **Reboot** & and login as the user you created.
-8. Add yourself to the `video` group, for the brightness control to work:
+### Trust the simple web installer script
 
-```
-sudo usermod -aG video $USER
+```bash
+wget https://raw.github.com/nwg-piotr/nwg-shell/main/webinstaller/arch.sh -O - | bash
 ```
 
-9. Install xdg-user-dirs, update:
+(it looks like this):
 
-```
-sudo pacman -S xdg-user-dirs
+```bash
+#!/usr/bash
+
+sudo pacman -S --noconfirm chromium mousepad thunar nano git man-db vi xdg-user-dirs
 xdg-user-dirs-update
-```
-
-10. **Reboot**
-11. Install `git`, `man-db` and `vi` packages, then set up baph - [Basic AUR Package Helper](https://bitbucket.org/natemaia/baph):
-```
-sudo pacman -S git man-db vi
+sudo usermod -aG video $USER
 git clone https://bitbucket.org/natemaia/baph.git
-cd baph
+cd baph || { echo "Failed cloning baph, terminating"; exit 1; }
 sudo make install
-```
-_You may use whatever AUR helper you like, but the Arch update notification icon (a preinstalled nwg-panel executor) relies on baph. baph is cool, anyway._
-
-12. Install the nwg-shell [AUR] package. It will pull all the necessary dependencies:
-```
 baph -inN nwg-shell
+nwg-shell-installer -w
+
 ```
-13. Install configs and style sheets with:
+
+or:
+
+### Perform all the steps on your own, modifying what you want
+
+In this case, in the last step you'll need to run the installer with the `-all` argument:
+
 ```
 nwg-shell-installer -a
 ```
 
-14. Type `sway` at the command prompt. You should see the nwg-shell settings window now:
+_You may use whatever AUR helper you like, but the Arch update trasy notifier relies on baph. baph is cool, anyway._
+
+7. Type `sway` at the command prompt. You should see the nwg-shell settings window now:
 
 ![2022-05-08-005239_screenshot](https://user-images.githubusercontent.com/20579136/167274409-cae5faad-e0a3-4fbf-b144-9f5ae7e79148.png)
 
-15. Review the 'Applications' settings. If you were connected to the web on first run, the latitude and longitude value in the **Night light** settings should reflect your timezone settings. Otherwise you may need to press the 'Calculate Lat/Long' button. Set you keyboard language if it's not `us`. **Remember to press apply**. Enjoy.
+8. Review the 'Applications' settings. If you were connected to the web on first run, the latitude and longitude value in the **Night light** settings should reflect your timezone settings. Otherwise you may need to press the 'Calculate Lat/Long' button. Set you keyboard language if it's not `us`. **Remember to press apply**. Enjoy.
 
 ## Dependencies
 
