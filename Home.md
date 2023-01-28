@@ -6,7 +6,7 @@ _NOTE: this guide does not cover all the Arch Linux installation and post-instal
 
 ## Installation
 
-It's going to take 25 minutes.
+It's going to take about 20 minutes.
 
 1. [Download](https://archlinux.org/download) Arch Linux ISO, boot from it.
 2. Run [guided installation](https://wiki.archlinux.org/title/Archinstall) with `archinstall`.
