@@ -21,6 +21,8 @@ At this point you may either:
 wget https://raw.github.com/nwg-piotr/nwg-shell/main/install/arch.sh && chmod u+x arch.sh && ./arch.sh && rm arch.sh
 ```
 
+or
+
 ### Reboot and take all the steps on your own, modifying what you want
 
 In this case, in the last step you'll need to run the installer with the `-a` argument (instead of `-w`):
