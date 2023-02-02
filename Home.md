@@ -1,4 +1,4 @@
-**How to set up nwg-shell on minimal Arch Linux install in several simple steps**:
+**How to set up nwg-shell on the Arch Linux sway session in several simple steps**:
 
 _NOTE: last tested with `archlinux-2023.01.01-x86_64.iso`_.
 
