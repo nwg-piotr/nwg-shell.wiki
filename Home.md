@@ -8,7 +8,7 @@ _NOTE: this guide does not cover all the Arch Linux installation and post-instal
 
 1. [Download](https://archlinux.org/download) Arch Linux ISO, boot from it.
 2. Run [guided installation](https://wiki.archlinux.org/title/Archinstall) with `archinstall`.
-3. Specify profile -> desktop -> sway.
+3. Select profile -> desktop -> sway.
 4. Select audio -> pipewire or pulseaudio.
 5. Configure network -> Use NetworkManager.
 6. **Reboot** & and login as the user you created.
