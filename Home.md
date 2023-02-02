@@ -31,7 +31,7 @@ In this case, in the last step you'll need to run the installer with the `-a` ar
 nwg-shell-installer -a
 ```
 
-_NOTE: You may use whatever AUR helper you like, but the Arch update trasy notifier relies on baph. baph is cool, anyway._
+_NOTE: You may use whatever AUR helper you like, but the Arch update tray notifier relies on baph. baph is cool, anyway._
 
 7. Type `sway` at the command prompt. You should see the nwg-shell settings window now:
 
