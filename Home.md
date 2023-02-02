@@ -43,7 +43,7 @@ _NOTE: You may delete the `waybar` and `dmenu` packages. They come with the defa
 
 ## Dependencies
 
-Just to let you know. If all above went well, you should already have them installed.
+Just to let you know. You should already have them installed.
 
 **Arch Linux repositories**
 
