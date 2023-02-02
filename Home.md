@@ -87,11 +87,4 @@ Just to let you know. If all above went well, you should already have them insta
 'python-setuptools' 
 'python-wheel'
 
-**optional**
-
-'chromium: suggested web browser' 
-'mousepad: suggested text editor' 
-'thunar: suggested file manager' 
-'nano: in case you hate vi'
-
 _NOTE: To speed up updates, you may want to keep `go` and `python-wheel` build dependencies installed on your system._
