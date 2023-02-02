@@ -31,7 +31,7 @@ In this case, in the last step you'll need to run the installer with the `-a` ar
 nwg-shell-installer -a
 ```
 
-_You may use whatever AUR helper you like, but the Arch update trasy notifier relies on baph. baph is cool, anyway._
+_NOTE: You may use whatever AUR helper you like, but the Arch update trasy notifier relies on baph. baph is cool, anyway._
 
 7. Type `sway` at the command prompt. You should see the nwg-shell settings window now:
 
@@ -47,40 +47,51 @@ Just to let you know. If all above went well, you should already have them insta
 
 **Arch Linux repositories**
 
-'foot' 
-'gnome-themes-extra' 
-'grim' 
-'jq' 
-'libappindicator-gtk3' 
-'light' 
+'foot'
+'gnome-themes-extra'
+'grim'
+'imagemagick'
+'jq'
+'libappindicator-gtk3'
+'light'
+'network-manager-applet'
 'pacman-contrib' 
-'papirus-icon-theme' 
-'playerctl' 
-'polkit-gnome' 
-'python-geopy' 
-'slurp' 
-'swappy' 
-'sway' 
-'swayidle' 
-'swaylock' 
-'wl-clipboard' 
+'papirus-icon-theme'
+'playerctl'
+'polkit-gnome'
+'python-geopy'
+'python-yaml'
+'slurp'
+'swappy'
+'sway'
+'swaybg'
+'swayidle'
+'swaylock'
+'ttf-dejavu'
+'wl-clipboard'
+'wlsunset' 
 'xorg-xwayland'
 
 **AUR**
 
-'azote' 
-'gopsuinfo' 
+'azote'
+'gopsuinfo'
+'gtklock-playerctl-module'
+'gtklock-powerbar-module'
+'gtklock-userinfo-module'
+'gtklock'
 'nwg-bar-bin'
-'nwg-displays' 
-'nwg-dock-bin' 
-'nwg-drawer-bin'
+'nwg-displays'
+'nwg-dock-bin'
+'nwg-drawer-bin' 
+'nwg-icon-picker'
 'nwg-look-bin'
-'nwg-menu-bin' 
-'nwg-panel' 
+'nwg-menu-bin'
+'nwg-panel'
 'nwg-shell-config' 
-'python-dasbus' 
-'swaync' 
-'wlsunset'
+'nwg-shell-wallpapers'
+'python-dasbus'
+'swaync'
 
 **make**
 
