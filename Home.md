@@ -8,40 +8,22 @@ _NOTE: this guide does not cover all the Arch Linux installation and post-instal
 
 1. [Download](https://archlinux.org/download) Arch Linux ISO, boot from it.
 2. Run [guided installation](https://wiki.archlinux.org/title/Archinstall) with `archinstall`.
-3. Specify profile -> desktop -> sway. _NOTE: probably any other profile will do the job, but for instance the i3 session comes with the lidhtdm display manager, that does not work with sway._
+3. Specify profile -> desktop -> sway.
 4. Select audio -> pipewire or pulseaudio.
 5. Configure network -> Use NetworkManager.
 6. **Reboot** & and login as the user you created.
 
-At this point you may eithe:
+At this point you may either:
 
-### Trust the simple web installer script
-
-```bash
-wget https://raw.github.com/nwg-piotr/nwg-shell/main/webinstaller/arch.sh -O - | bash
-```
-
-(it looks like this):
+### Trust the simple [installer script](https://github.com/nwg-piotr/nwg-shell/blob/main/install/arch.sh)
 
 ```bash
-#!/usr/bash
-
-sudo pacman -S --noconfirm chromium mousepad thunar nano git man-db vi xdg-user-dirs
-xdg-user-dirs-update
-sudo usermod -aG video $USER
-git clone https://bitbucket.org/natemaia/baph.git
-cd baph || { echo "Failed cloning baph, terminating"; exit 1; }
-sudo make install
-baph -inN nwg-shell
-nwg-shell-installer -w
-
+wget https://raw.github.com/nwg-piotr/nwg-shell/main/install/arch.sh && chmod u+x arch.sh && ./arch.sh && rm arch.sh
 ```
 
-or:
+### Reboot and take all the steps on your own, modifying what you want
 
-### Perform all the steps on your own, modifying what you want
-
-In this case, in the last step you'll need to run the installer with the `-all` argument:
+In this case, in the last step you'll need to run the installer with the `-a` argument (instead of `-w`):
 
 ```
 nwg-shell-installer -a
@@ -54,6 +36,8 @@ _You may use whatever AUR helper you like, but the Arch update trasy notifier re
 ![2022-05-08-005239_screenshot](https://user-images.githubusercontent.com/20579136/167274409-cae5faad-e0a3-4fbf-b144-9f5ae7e79148.png)
 
 8. Review the 'Applications' settings. If you were connected to the web on first run, the latitude and longitude value in the **Night light** settings should reflect your timezone settings. Otherwise you may need to press the 'Calculate Lat/Long' button. Set you keyboard language if it's not `us`. **Remember to press apply**. Enjoy.
+
+_NOTE: You may delete the `waybar` and `dmenu` packages. They come with the default Arch sway session, but nwg-shell doesn't use them._
 
 ## Dependencies
 
