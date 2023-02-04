@@ -45,7 +45,41 @@ _NOTE: To speed up updates, you may want to install `go` and `python-wheel` (bui
 
 # Fedora
 
-coming soon
+Nwg-shell in Fedora is fully packaged in the Copr repository: https://copr.fedorainfracloud.org/coprs/tofik/nwg-shell/
+
+Copr is not official repository, it is similar to AUR in Arch Linux. So, before installing nwg-shell in Fedora, the Copr repo must be enabled in the system. Then, the nwg-shell package should be installed, and then, the `nwg-shell-installer -a` should be executed to install necesary configuration files. We provide an automated instalation scripts that will do everything automatically for you.
+
+Fedora will soon introduce an Sway Spin: https://fedoraproject.org/wiki/Changes/Fedora_Sway_Spin.
+
+So, it is recommend to install the Sway Spin if you plan to install nwg-shell. But installing Sway and nwg-shell on another Fedora Spin should also work, but was not tested.
+
+Fedora Sway Spin is not yet released but install images of Rawhide (development version of Fedora 38) are available, and install scripts was tested on it.
+
+Live ISO images (select Sway version): https://dl.fedoraproject.org/pub/fedora/linux/development/rawhide/Spins/x86_64/iso
+Fedora Sericea (Sway Spin based on ostree): https://dl.fedoraproject.org/pub/fedora/linux/development/rawhide/Sericea/x86_64/iso/
+
+## Install on Fedora
+
+1. Boot Live installer linked above
+2. Press Win+d or Win+Enter and type `liveinst`
+3. Follow on screen instructions to install the system
+4. After installation do a reboot
+5. After first login, execute the installer script and follow instructions to select default apps
+```bash
+wget https://raw.github.com/nwg-piotr/nwg-shell/main/install/fedora.sh && chmod u+x fedora.sh && ./fedora.sh && rm fedora.sh
+```
+6. Reboot the system
+
+## Install on Fedora Sericea (ostree variant)
+
+1. Boot the installer linked above
+2. Follow on screen instructions to install the system
+3. After installation do a reboot
+4. After first login, execute the installer script and follow instructions to select default apps
+```bash
+wget https://raw.github.com/nwg-piotr/nwg-shell/main/install/fedora-ostree.sh && chmod u+x fedora-ostree.sh && ./fedora-ostree.sh && rm fedora-ostree.sh
+```
+5. Reboot the system
 
 # Slackware
 
