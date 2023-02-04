@@ -15,7 +15,7 @@ _NOTE: this guide does not cover all the Arch Linux installation and post-instal
 
 At this point you may either:
 
-### Trust the [installer script](https://github.com/nwg-piotr/nwg-shell/blob/main/install/arch.sh)
+## Trust the [installer script](https://github.com/nwg-piotr/nwg-shell/blob/main/install/arch.sh)
 
 ```bash
 wget https://raw.github.com/nwg-piotr/nwg-shell/main/install/arch.sh && chmod u+x arch.sh && ./arch.sh && rm arch.sh
@@ -23,7 +23,7 @@ wget https://raw.github.com/nwg-piotr/nwg-shell/main/install/arch.sh && chmod u+
 
 or
 
-### Reboot and take all the steps on your own, modifying what you want
+## Reboot and take all the steps on your own, modifying what you want
 
 In this case, in the last step you'll need to run the installer with the `-a` argument (instead of `-w`):
 
