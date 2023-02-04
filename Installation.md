@@ -1,4 +1,4 @@
-**How to set up nwg-shell on the Arch Linux sway session in several simple steps**:
+# Arch Linux
 
 _NOTE: last tested with `archlinux-2023.02.01-x86_64.iso`_.
 
@@ -41,61 +41,12 @@ _NOTE: You may use whatever AUR helper you like, but the Arch update tray notifi
 
 _NOTE: You may delete the `waybar` and `dmenu` packages. They come with the default Arch sway session, but nwg-shell doesn't use them._
 
-## Dependencies
+_NOTE: To speed up updates, you may want to install `go` and `python-wheel` (build dependencies) on your system._
 
-Just to let you know. You should already have them installed.
+# Fedora
 
-**Arch Linux repositories**
+coming soon
 
-'foot'
-'gnome-themes-extra'
-'grim'
-'imagemagick'
-'jq'
-'libappindicator-gtk3'
-'light'
-'network-manager-applet'
-'pacman-contrib' 
-'papirus-icon-theme'
-'playerctl'
-'polkit-gnome'
-'python-geopy'
-'python-yaml'
-'slurp'
-'swappy'
-'sway'
-'swaybg'
-'swayidle'
-'swaylock'
-'ttf-dejavu'
-'wl-clipboard'
-'wlsunset' 
-'xorg-xwayland'
+# Slackware
 
-**AUR**
-
-'azote'
-'gopsuinfo'
-'gtklock-playerctl-module'
-'gtklock-powerbar-module'
-'gtklock-userinfo-module'
-'gtklock'
-'nwg-bar-bin'
-'nwg-displays'
-'nwg-dock-bin'
-'nwg-drawer-bin' 
-'nwg-icon-picker'
-'nwg-look-bin'
-'nwg-menu-bin'
-'nwg-panel'
-'nwg-shell-config' 
-'nwg-shell-wallpapers'
-'python-dasbus'
-'swaync'
-
-**make**
-
-'python-setuptools' 
-'python-wheel'
-
-_NOTE: To speed up updates, you may want to keep `go` and `python-wheel` build dependencies installed on your system._
+coming soon
