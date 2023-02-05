@@ -45,6 +45,8 @@ _NOTE: To speed up updates, you may want to install `go` and `python-wheel` (bui
 
 # Fedora
 
+Installation steps & script by [@kuba3351](https://github.com/kuba3351).
+
 Nwg-shell in Fedora is fully packaged in the Copr repository: https://copr.fedorainfracloud.org/coprs/tofik/nwg-shell/
 
 Copr is not official repository, it is similar to AUR in Arch Linux. So, before installing nwg-shell in Fedora, the Copr repo must be enabled in the system. Then, the nwg-shell package should be installed, and then, the `nwg-shell-installer -a` should be executed to install necesary configuration files. We provide an automated instalation scripts that will do everything automatically for you.
@@ -83,4 +85,4 @@ wget https://raw.github.com/nwg-piotr/nwg-shell/main/install/fedora-ostree.sh &&
 
 # Slackware
 
-coming soon
+[Work in progress](https://github.com/mac-a-r0ni/nwg-shell_slackbuilds) by [mac-a-r0ni](https://github.com/mac-a-r0ni).
