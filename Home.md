@@ -84,5 +84,11 @@ wget https://raw.github.com/nwg-piotr/nwg-shell/main/install/fedora-ostree.sh &&
 5. Reboot the system
 
 # Slackware
+## Slackware 15.0 (x86, x86_64)
+1. Download the [nwg-shell](https://slackbuilds.org/repository/15.0/desktop/nwg-shell/) scripts manually or use a TUI tool such as 'sbopkg' or 'sboui' to auto-install deps from [SBo](https://slackbuilds.org).
+2. After building and install, ensure your user account is added to the 'video' group, and run 'xdg-user-dirs-update'.
+3. Afterwards, run the nwg-installer script to setup your environment, 'nwg-shell-installer -a'.
+4. Execute 'sway' to load nwg-shell.
+
 
 [Work in progress](https://github.com/mac-a-r0ni/nwg-shell_slackbuilds) by [mac-a-r0ni](https://github.com/mac-a-r0ni).
