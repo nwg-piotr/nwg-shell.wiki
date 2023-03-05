@@ -1,6 +1,6 @@
 # Arch Linux
 
-_NOTE: last tested with `archlinux-2023.02.01-x86_64.iso`_.
+_NOTE: last tested with `archlinux-2023.03.01-x86_64.iso`_.
 
 _NOTE: this guide does not cover all the Arch Linux installation and post-installation steps. That's why we have the [Arch Wiki](https://wiki.archlinux.org/)._
 
