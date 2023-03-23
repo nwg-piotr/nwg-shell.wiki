@@ -90,7 +90,7 @@ wget https://raw.github.com/nwg-piotr/nwg-shell/main/install/fedora-ostree.sh &&
 3. Afterwards, run the nwg-installer script to setup your environment, `nwg-shell-installer -a`.
 4. Execute `sway` to load nwg-shell.
 
-##Slackware64-current (x86_64-development)
+## Slackware64-current (x86_64-development)
 1. Download & install [slackpkg+](http://slakfinder.org/slackpkg+.html) to add custom repositories to the distro.
 2. Edit `/etc/slackpkg/slackpkgplus.conf` adding this information to the configuration file:
 `MIRRORPLUS['nwg-shell']=https://slackware.lngn.net/pub/x86_64/slackware64-current/nwg-shell/` also ensure you add `nwg-shell` to the `PKGS_PRIORITY` and `REPOPLUS` fields.
