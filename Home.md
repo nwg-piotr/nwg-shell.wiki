@@ -87,15 +87,16 @@ wget https://raw.github.com/nwg-piotr/nwg-shell/main/install/fedora-ostree.sh &&
 ## Slackware 15.0 (x86, x86_64)
 1. Download the [nwg-shell](https://slackbuilds.org/repository/15.0/desktop/nwg-shell/) scripts manually or use a TUI tool such as `sbopkg` or `sboui` to auto-install deps from [SBo](https://slackbuilds.org).
 2. After building and install, ensure your user account is added to the `video` group, and run `xdg-user-dirs-update`.
-3. Afterwards, run the nwg-installer script to setup your environment, `nwg-shell-installer -a`.
-4. Execute `sway` to load nwg-shell.
+3. As `root` run `/usr/sbin/pipewire-enable.sh`.
+4. Afterwards, run the nwg-installer script to setup your environment, `nwg-shell-installer -a`.
+5. Execute `sway` to load nwg-shell.
 
 ## Slackware64-current (x86_64-development)
 1. Download & install [slackpkg+](http://slakfinder.org/slackpkg+.html) to add custom repositories to the distro.
 2. Edit `/etc/slackpkg/slackpkgplus.conf` adding this information to the configuration file:
 `MIRRORPLUS['nwg-shell']=https://slackware.lngn.net/pub/x86_64/slackware64-current/nwg-shell/` also ensure you add `nwg-shell` to the `PKGS_PRIORITY` and `REPOPLUS` fields.
 3. Run `slackpkg update && slackpkg install nwg-shell` as `root`. This will install binary packages (you will not have to build anything).
-4. Then follow Steps 2-4 for **Slackware 15.0** above.
+4. Then follow Steps 2-5 for **Slackware 15.0** above.
 
 
 [Work in progress](https://github.com/mac-a-r0ni/nwg-shell_slackbuilds) by [mac-a-r0ni](https://github.com/mac-a-r0ni).
