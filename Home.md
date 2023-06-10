@@ -23,7 +23,7 @@ wget https://raw.github.com/nwg-piotr/nwg-shell/main/install/arch.sh && chmod u+
 
 or
 
-## Take all the steps on your own, modifying what you want
+## Take all the steps on your own
 
 In this case, in the last step you'll need to run the installer with the `-a` argument (instead of `-w`):
 
@@ -100,3 +100,10 @@ wget https://raw.github.com/nwg-piotr/nwg-shell/main/install/fedora-ostree.sh &&
 
 
 [Work in progress](https://github.com/mac-a-r0ni/nwg-shell_slackbuilds) by [mac-a-r0ni](https://github.com/mac-a-r0ni).
+
+## Adding Hyprland support to your current installation
+
+As the updater in its current state does not support optional updates, you need to do it manually.
+
+1. Install `hyprland` and `wlr-randr`;
+2. Run `nwg-shell-installer -r -hypr` to add missing Hyprland presets.
