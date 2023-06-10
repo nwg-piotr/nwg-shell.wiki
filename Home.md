@@ -23,7 +23,7 @@ wget https://raw.github.com/nwg-piotr/nwg-shell/main/install/arch.sh && chmod u+
 
 or
 
-## Reboot and take all the steps on your own, modifying what you want
+## Take all the steps on your own, modifying what you want
 
 In this case, in the last step you'll need to run the installer with the `-a` argument (instead of `-w`):
 
@@ -33,7 +33,7 @@ nwg-shell-installer -a
 
 _NOTE: You may use whatever AUR helper you like, but the Arch update tray notifier relies on baph. baph is cool, anyway._
 
-7. Type `sway` at the command prompt. You should see the nwg-shell settings window now:
+7. Type `sway` (or `Hyprland`, if you installed Hyprland support) at the command prompt. You should see the nwg-shell settings window now:
 
 ![image](https://user-images.githubusercontent.com/20579136/216204413-ee60407c-1be1-412e-bbec-bb1e71e807da.png)
 
