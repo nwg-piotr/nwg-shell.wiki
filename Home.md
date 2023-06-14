@@ -101,7 +101,7 @@ wget https://raw.github.com/nwg-piotr/nwg-shell/main/install/fedora-ostree.sh &&
 
 [Work in progress](https://github.com/mac-a-r0ni/nwg-shell_slackbuilds) by [mac-a-r0ni](https://github.com/mac-a-r0ni).
 
-# Adding Hyprland support to your current installation
+# Adding Hyprland support to your pre-0.5.x installation
 
 As the updater in its current state does not support optional updates, you need to do it manually.
 
