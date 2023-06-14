@@ -112,7 +112,7 @@ As the updater in its current state does not support optional updates, you need 
 
 ## From scratch
 
-Run `nwg-shell-installer -a [-hypr]` to overwrite all default presets (use `-hypr` argument to include Hyprland presets).
+Run `nwg-shell-installer -a [-hypr]` to overwrite all default presets w/ default files (use `-hypr` argument to include Hyprland presets).
 
 ## Selectively
 
