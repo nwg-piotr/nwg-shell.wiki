@@ -28,7 +28,7 @@ or
 In this case, in the last step you'll need to run the installer with the `-a` argument (instead of `-w`):
 
 ```
-nwg-shell-installer -a
+nwg-shell-installer -a [-hypr]
 ```
 
 _NOTE: You may use whatever AUR helper you like, but the Arch update tray notifier relies on baph. baph is cool, anyway._
