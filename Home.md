@@ -107,3 +107,13 @@ As the updater in its current state does not support optional updates, you need 
 
 1. Install `hyprland` and `wlr-randr`;
 2. Run `nwg-shell-installer -r -hypr` to add missing Hyprland presets.
+
+# Installing / restoring default presets
+
+## From scratch
+
+Run `nwg-shell-installer -a [-hypr]` to overwrite all default presets (use `-hypr` argument to include Hyprland presets).
+
+## Selectively
+
+Remove preset files you want to restore manually, then run `nwg-shell-installer -r [-hypr]`.
