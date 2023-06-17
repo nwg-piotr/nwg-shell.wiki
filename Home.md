@@ -83,6 +83,29 @@ wget https://raw.github.com/nwg-piotr/nwg-shell/main/install/fedora-ostree.sh &&
 ```
 5. Reboot the system
 
+#### Sericea-Saigon:
+
+## Install Sericea-Saigon (ostree variant with nwg-shell in the image)
+
+To rebase an existing Silverblue/Kinoite/Sericea installation to the latest build:
+```
+sudo rpm-ostree rebase ostree-unverified-registry:ghcr.io/sericea-saigon/sericea-saigon:latest
+```
+The `latest` tag will automatically point to the latest build. That build will still always use the Fedora version specified in `recipe.yml`, right now version 38
+
+#### Install Nwg-shell:
+
+-   login and press Super+Enter to open a terminal window
+-   type nwg-shell-installer -a & press Enter
+-   Press Super+Shift+e to exit Sway and login again: your configuration of nwg-shell can begin!
+
+#### Enable Flathub:
+
+We enable Flathub the hardcore way:
+-   press Super+Enter to open a terminal
+-   type 'flatpak remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo' & press Enter
+-   authorize with the admin password and you're good to go and install flatpaks from the CLI.
+
 # Slackware
 ## Slackware 15.0 (x86, x86_64)
 1. Download the [nwg-shell](https://slackbuilds.org/repository/15.0/desktop/nwg-shell/) scripts manually or use a TUI tool such as `sbopkg` or `sboui` to auto-install deps from [SBo](https://slackbuilds.org).
