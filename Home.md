@@ -103,6 +103,7 @@ We enable Flathub the hardcore way:
 -   press Super+Enter to open a terminal
 -   type 'flatpak remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo' & press Enter
 -   authorize with the admin password and you're good to go and install flatpaks from the CLI.
+
 More information at https://github.com/sericea-saigon
 
 # Slackware
