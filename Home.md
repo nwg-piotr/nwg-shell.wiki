@@ -1,6 +1,6 @@
 # Arch Linux
 
-_NOTE: last tested with `archlinux-2023.07.01-x86_64.iso`_.
+_NOTE: last tested with `archlinux-2023.08.01-x86_64.iso`_.
 
 _NOTE: this guide does not cover all the Arch Linux installation and post-installation steps. That's why we have the [Arch Wiki](https://wiki.archlinux.org/)._
 
@@ -8,7 +8,7 @@ _NOTE: this guide does not cover all the Arch Linux installation and post-instal
 
 1. [Download](https://archlinux.org/download) Arch Linux ISO, boot from it.
 2. Run [guided installation](https://wiki.archlinux.org/title/Archinstall) with `archinstall`.
-3. Select profile -> desktop -> sway.
+3. Select profile -> Minimal.
 4. Select audio -> pipewire or pulseaudio.
 5. Configure network -> Use NetworkManager.
 6. **Reboot** & and login as the user you created.
@@ -20,6 +20,7 @@ At this point you may either:
 ## Trust the [installer script](https://github.com/nwg-piotr/nwg-shell/blob/main/install/arch.sh)
 
 ```bash
+sudo pacman -S wget
 wget https://raw.github.com/nwg-piotr/nwg-shell/main/install/arch.sh && chmod u+x arch.sh && ./arch.sh && rm arch.sh
 ```
 
