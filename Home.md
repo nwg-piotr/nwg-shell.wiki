@@ -10,8 +10,9 @@ _NOTE: this guide does not cover all the Arch Linux installation and post-instal
 2. Run [guided installation](https://wiki.archlinux.org/title/Archinstall) with `archinstall`.
 3. Select profile -> Minimal.
 4. Select audio -> pipewire or pulseaudio.
-5. Configure network -> Use NetworkManager.
-6. **Reboot** & and login as the user you created.
+5. Additional packages -> install `wget`.
+6. Configure network -> Use NetworkManager.
+7. **Reboot** & and login as the user you created.
 
 (you'll be asked if to install Hyprland later)
 
@@ -20,7 +21,6 @@ At this point you may either:
 ## Trust the [installer script](https://github.com/nwg-piotr/nwg-shell/blob/main/install/arch.sh)
 
 ```bash
-sudo pacman -S wget
 wget https://raw.github.com/nwg-piotr/nwg-shell/main/install/arch.sh && chmod u+x arch.sh && ./arch.sh && rm arch.sh
 ```
 
@@ -40,9 +40,8 @@ _NOTE: You may use whatever AUR helper you like, but the Arch update tray notifi
 
 ![image](https://user-images.githubusercontent.com/20579136/216204413-ee60407c-1be1-412e-bbec-bb1e71e807da.png)
 
-8. Enjoy.
-
-_NOTE: You may delete the `waybar` and `dmenu` packages. They come with the default Arch sway session, but nwg-shell doesn't use them._
+8. The nwg-shell-config utility should be started on 1st run. Revise the settings, e.g. your location, keyboard settings, applications.
+Don't forget to press the "Apply" button, or your text editor, file manager and web browser key bindings won't work.
 
 _NOTE: To speed up updates, you may want to install `go` and `python-wheel` (build dependencies) on your system._
 
