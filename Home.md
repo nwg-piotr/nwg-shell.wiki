@@ -19,11 +19,11 @@ _NOTE: this guide does not cover all the Arch Linux installation and post-instal
 wget https://raw.github.com/nwg-piotr/nwg-shell/main/install/arch.sh && chmod u+x arch.sh && ./arch.sh && rm arch.sh
 ```
 
-9. Type `sway` (or `Hyprland`, if you installed Hyprland support) at the command prompt. You should see the nwg-shell settings window now:
+9. Reboot. Type `sway` (or `Hyprland`, if you installed Hyprland support) at the command prompt. You should see the nwg-shell settings window now:
 
 ![image](https://user-images.githubusercontent.com/20579136/216204413-ee60407c-1be1-412e-bbec-bb1e71e807da.png)
 
-10. Revise the settings, e.g. your location, keyboard settings, applications. **Don't forget to press the "Apply" button**, or your text editor, file manager and web browser key bindings won't work.
+10. Check the settings, e.g. your location, keyboard layout, applications. **Don't forget to press the "Apply" button**, or your text editor, file manager and web browser key bindings won't work.
 
 _NOTE: To speed up updates, you may want to install `go` and `python-wheel` (build dependencies) on your system._
 
