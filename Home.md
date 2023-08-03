@@ -14,7 +14,7 @@ _NOTE: this guide does not cover all the Arch Linux installation and post-instal
 6. Configure network -> Use NetworkManager.
 7. **Reboot** & and login as the user you created.
 
-Run the [installer script](https://github.com/nwg-piotr/nwg-shell/blob/main/install/arch.sh). It will perform further installation steps for you. It will also ask if to install Hyprland.
+Run the [installer script](https://github.com/nwg-piotr/nwg-shell/blob/main/install/arch.sh). It will perform further installation steps for you. It will also ask whether to install Hyprland.
 
 ```bash
 wget https://raw.github.com/nwg-piotr/nwg-shell/main/install/arch.sh && chmod u+x arch.sh && ./arch.sh && rm arch.sh
