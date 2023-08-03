@@ -16,25 +16,11 @@ _NOTE: this guide does not cover all the Arch Linux installation and post-instal
 
 (you'll be asked if to install Hyprland later)
 
-At this point you may either:
-
-## Trust the [installer script](https://github.com/nwg-piotr/nwg-shell/blob/main/install/arch.sh)
+Run the [installer script](https://github.com/nwg-piotr/nwg-shell/blob/main/install/arch.sh)
 
 ```bash
 wget https://raw.github.com/nwg-piotr/nwg-shell/main/install/arch.sh && chmod u+x arch.sh && ./arch.sh && rm arch.sh
 ```
-
-or
-
-## Take all the steps on your own
-
-In this case, in the last step you'll need to run the installer with the `-a` argument (instead of `-w`):
-
-```
-nwg-shell-installer -a [-hypr]
-```
-
-_NOTE: You may use whatever AUR helper you like, but the Arch update tray notifier relies on baph. baph is cool, anyway._
 
 8. Type `sway` (or `Hyprland`, if you installed Hyprland support) at the command prompt. You should see the nwg-shell settings window now:
 
@@ -43,6 +29,8 @@ _NOTE: You may use whatever AUR helper you like, but the Arch update tray notifi
 9. Revise the settings, e.g. your location, keyboard settings, applications. **Don't forget to press the "Apply" button**, or your text editor, file manager and web browser key bindings won't work.
 
 _NOTE: To speed up updates, you may want to install `go` and `python-wheel` (build dependencies) on your system._
+
+_NOTE: You may use whatever AUR helper you like, but the Arch update tray notifier relies on [baph](https://bitbucket.org/natemaia/baph/src/master/) by Nate Maia. Baph is cool, anyway._
 
 # Fedora
 
