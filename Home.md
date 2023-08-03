@@ -36,12 +36,12 @@ nwg-shell-installer -a [-hypr]
 
 _NOTE: You may use whatever AUR helper you like, but the Arch update tray notifier relies on baph. baph is cool, anyway._
 
-7. Type `sway` (or `Hyprland`, if you installed Hyprland support) at the command prompt. You should see the nwg-shell settings window now:
+8. Type `sway` (or `Hyprland`, if you installed Hyprland support) at the command prompt. You should see the nwg-shell settings window now:
 
 ![image](https://user-images.githubusercontent.com/20579136/216204413-ee60407c-1be1-412e-bbec-bb1e71e807da.png)
 
-8. The nwg-shell-config utility should be started on 1st run. Revise the settings, e.g. your location, keyboard settings, applications.
-Don't forget to press the "Apply" button, or your text editor, file manager and web browser key bindings won't work.
+9. The nwg-shell-config utility should be started on 1st run. Revise the settings, e.g. your location, keyboard settings, applications.
+**Don't forget to press the "Apply" button**, or your text editor, file manager and web browser key bindings won't work.
 
 _NOTE: To speed up updates, you may want to install `go` and `python-wheel` (build dependencies) on your system._
 
