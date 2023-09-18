@@ -1,6 +1,8 @@
 # Arch Linux
 
-As for September 16th, 2023, you may set up Arch Linux with nwg-shell by installing from the [nwg-iso](https://github.com/nwg-piotr/nwg-iso). This is the very first public release. Or just do everything the old way, by following the steps below.
+[![Download nwg-iso](https://a.fsdn.com/con/app/sf-download-button)](https://sourceforge.net/projects/nwg-iso/files/latest/download)
+
+New: Arch Linux iso with nwg-shell included. You may set up Arch Linux with nwg-shell from scratch by installing from the [nwg-iso](https://github.com/nwg-piotr/nwg-iso). Or just do everything the old way, by following the steps below.
 
 _NOTE: this guide does not cover all the Arch Linux installation and post-installation steps. That's why we have the [Arch Wiki](https://wiki.archlinux.org/)._
 
