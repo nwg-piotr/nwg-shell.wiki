@@ -1,6 +1,6 @@
 # Arch Linux
 
-[![Download nwg-iso](https://a.fsdn.com/con/app/sf-download-button)](https://sourceforge.net/projects/nwg-iso/files/latest/download)
+[![Download nwg-iso](https://a.fsdn.com/con/app/sf-download-button)](https://sourceforge.net/projects/nwg-iso)
 
 New: Arch Linux iso with nwg-shell included. You may set up Arch Linux with nwg-shell from scratch by installing from the [nwg-iso](https://github.com/nwg-piotr/nwg-iso). Or just do everything the old way, by following the steps below.
 
