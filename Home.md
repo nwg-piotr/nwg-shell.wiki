@@ -71,28 +71,44 @@ wget https://raw.github.com/nwg-piotr/nwg-shell/main/install/fedora-ostree.sh &&
 ```
 5. Reboot the system
 
-#### Sericea-Saigon:
+# The Saigoneer-Sericea-NWG:
 
-## Install Sericea-Saigon (ostree variant with nwg-shell in the image)
+The Saigoneer-Sericea-NWG is my personal take on Sericea (immutable Fedora Sway), where I have added some cli tools (i.e fastfetch, htop, mc etc), some applications (nemo, duf & exa) and where I have pruned the original base image. Most importantly it includes the great NWG-shell!
+
+## Installation
 
 To rebase an existing Silverblue/Kinoite/Sericea installation to the latest build:
+
+- First rebase to the unsigned image, to get the proper signing keys and policies installed:
+  ```
+  sudo rpm-ostree rebase ostree-unverified-registry:ghcr.io/thesaigoneer-sericea/thesaigoneer-sericea:latest
+  ```
+- Reboot to complete the rebase:
+  ```
+  systemctl reboot
+  ```
+- Press Ctrl+Alt+F3 in the SDDM login screen to enter a command shell and login with your username and password.
+
+- Then rebase to the signed image, like this:
+  ```
+  sudo rpm-ostree rebase ostree-image-signed:docker://ghcr.io/thesaigoneer-sericea/thesaigoneer-sericea:latest
+  ```
+- Reboot again to complete the installation
+  ```
+  systemctl reboot
+  ```
+
+After that reboot again press Ctrl+Alt+F3 in the SDDM login screen to enter a command shell and login with your username and password.
+In there type: 
+
 ```
-sudo rpm-ostree rebase ostree-unverified-registry:ghcr.io/sericea-saigon/sericea-saigon:latest
+nwg-shell-installer -a
 ```
-#### Install Nwg-shell:
+- Press Enter, complete installation and type sway to enter your nwg session.
 
--   login and press Super+Enter to open a terminal window
--   type nwg-shell-installer -a & press Enter
--   Press Super+Shift+e to exit Sway and login again: your configuration of nwg-shell can begin!
+The next you boot and enter your credentials into SDDM you will be taken to the nwg-shell environment straight away.
 
-#### Enable Flathub:
-
-We enable Flathub the hardcore way:
--   press Super+Enter to open a terminal
--   type 'flatpak remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo' & press Enter
--   authorize with the admin password and you're good to go and install flatpaks from the CLI.
-
-More information at https://github.com/sericea-saigon
+More information at https://github.com/thesaigoneer-sericea/thesaigoneer-sericea/blob/live/README.md
 
 # Slackware
 ## Slackware 15.0 (x86, x86_64)
