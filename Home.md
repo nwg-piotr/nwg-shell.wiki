@@ -106,7 +106,7 @@ nwg-shell-installer -a
 ```
 - Press Enter, complete installation and type sway to enter your nwg session.
 
-The next you boot and enter your credentials into SDDM you will be taken to the nwg-shell environment straight away.
+The next you boot up and enter your credentials into SDDM you will be taken to the nwg-shell environment straight away.
 
 More information at https://github.com/thesaigoneer-sericea/thesaigoneer-sericea/blob/live/README.md
 
