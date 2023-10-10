@@ -71,9 +71,9 @@ wget https://raw.github.com/nwg-piotr/nwg-shell/main/install/fedora-ostree.sh &&
 ```
 5. Reboot the system
 
-# thesaigoneer-sericea-nwg:
+# Thesaigoneer-sericea-nwg:
 
-Thesaigoneer-sericea-nwg docker image is my personal take on Sericea (immutable Fedora Sway), where I have added some cli tools (i.e fastfetch, btop, mc etc), some applications (nemo, pamixer & lsd) and where I have pruned the original base image. Most importantly it includes the great nwg-shell!
+The saigoneer-sericea-nwg docker image is my personal take on Sericea (immutable Fedora Sway), where I have added some cli tools (i.e fastfetch, btop, mc etc), some applications (nemo, pamixer & lsd) and where I have pruned the original base image. Most importantly it includes the great nwg-shell!
 
 ## Installation
 
