@@ -71,15 +71,15 @@ wget https://raw.github.com/nwg-piotr/nwg-shell/main/install/fedora-ostree.sh &&
 ```
 5. Reboot the system
 
-# Thesaigoneer-sericea-nwg:
+# thesaigoneer-sericea-nwg:
 
-The saigoneer-sericea-nwg docker image is my personal take on Sericea (immutable Fedora Sway), where I have added some cli tools (i.e fastfetch, btop, mc etc), some applications (nemo, pamixer & lsd) and where I have pruned the original base image. Most importantly it includes the great nwg-shell!
+The saigoneer-sericea-nwg docker image is a personal take on Sericea (immutable Fedora Sway), where I have added some cli tools (i.e fastfetch, btop, mc etc), some applications (nemo, pamixer & lsd) and where I have pruned the original base image. Most importantly it includes the great nwg-shell!
 
 ## Installation
 
 To rebase an existing Silverblue/Kinoite/Sericea installation to the latest build:
 
-- First rebase to the unsigned image, to get the proper signing keys and policies installed:
+- First rebase to the unsigned image, to get the proper signing keys and policies installed (Super+Return to enter the terminal):
   ```
   sudo rpm-ostree rebase ostree-unverified-registry:ghcr.io/thesaigoneer-sericea/thesaigoneer-sericea:latest
   ```
@@ -87,9 +87,9 @@ To rebase an existing Silverblue/Kinoite/Sericea installation to the latest buil
   ```
   systemctl reboot
   ```
-- Press Ctrl+Alt+F3 in the SDDM login screen to enter a command shell and login with your username and password.
+- Sign in the SDDM login screen with your username and password.
 
-- Then rebase to the signed image, like this:
+- Then rebase to the signed image, (Super+Return to enter the terminal):
   ```
   sudo rpm-ostree rebase ostree-image-signed:docker://ghcr.io/thesaigoneer-sericea/thesaigoneer-sericea:latest
   ```
@@ -98,15 +98,14 @@ To rebase an existing Silverblue/Kinoite/Sericea installation to the latest buil
   systemctl reboot
   ```
 
-After that reboot again press Ctrl+Alt+F3 in the SDDM login screen to enter a command shell and login with your username and password.
-In there type: 
+After that reboot login, press Super+Return to enter the terminal and type: 
 
 ```
 nwg-shell-installer -a
 ```
 - Press Enter, complete installation and type sway to enter your nwg session.
 
-The next you boot up and enter your credentials into SDDM you will be taken to the nwg-shell environment straight away.
+The next you boot and enter your credentials into SDDM you will be taken to the nwg-shell environment straight away.
 
 More information at https://github.com/thesaigoneer-sericea/thesaigoneer-sericea/blob/live/README.md
 
