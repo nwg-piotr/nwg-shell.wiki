@@ -143,3 +143,10 @@ Run `nwg-shell-installer -a [-hypr]` to overwrite all default presets w/ default
 ## Selectively
 
 Remove preset files you want to restore manually, then run `nwg-shell-installer -r [-hypr]`.
+
+# Venom
+Ngw-shell  is packaged in main repo, only install the meta package:
+Run `scratch install ngw-shell`.
+Run `nwg-shell-installer -a` for create initial config files.
+Run sway with a dbus session enable, like this `dbus-run-session sway`.
+Configure from `nwg-config-sway`and apply changes, if you need.
