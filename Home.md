@@ -124,8 +124,18 @@ More information at https://github.com/thesaigoneer-sericea/thesaigoneer-sericea
 3. Run `slackpkg update && slackpkg install nwg-shell` as `root`. This will install binary packages (you will not have to build anything).
 4. Then follow Steps 2-5 for **Slackware 15.0** above.
 
-
 [Work in progress](https://github.com/mac-a-r0ni/nwg-shell_slackbuilds) by [mac-a-r0ni](https://github.com/mac-a-r0ni).
+
+# Venom
+
+1. Nwg-shell is packaged in main repo.
+2. Also sway and Hyprland.
+3. By default nwg-shell have sway as part of it's meta-package.
+4. Installation: run `scratch install nwg-shell` .
+5. Initial configuration : run `nwg-shell-installer -a`.
+6. Session: run `dbus-run-session sway`.
+7. Configure your desktop: run `nwg-config-sway`.
+
 
 # Adding Hyprland support to your pre-0.5.x installation
 
@@ -143,12 +153,3 @@ Run `nwg-shell-installer -a [-hypr]` to overwrite all default presets w/ default
 ## Selectively
 
 Remove preset files you want to restore manually, then run `nwg-shell-installer -r [-hypr]`.
-
-# Venom
-1. Ngw-shell is packaged in main repo.
-2. Also sway and hyprland.
-3. By default ngw-shell have sway as part of it's metapackage.
-4. Installation: run `scratch install ngw-shell` .
-5. Initial configuration : run `nwg-shell-installer -a` .
-6. Session : run `dbus-run-session sway` .
-7. Configure your desktop: run  `nwg-config-sway` .
