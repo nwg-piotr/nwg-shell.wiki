@@ -76,8 +76,11 @@ nwg-shell and its subprojects are available in Gentoo's user repository [GURU](h
 1. Add the GURU to the systems package repositories with `sudo eselect repository enable guru` 
 2. Update the local package index `sudo emerge --sync guru`
 3. Install sway or hyprland with `sudo emerge -a gui-wm/sway` / `sudo emerge -a gui-wm/hyprland`
-4. Install the meta package gui-apps/nwg with `sudo emerge -a gui-apps/nwg`. This will pull in all the dependencies of nwg-shell like nwg-panel, nwg-drawer... But be aware the nwg project has more to offer which is not a hard dependency of nwg-shell but can be installed additionally.  
+4. If nwg should be installed for hyprland, set the `hyprland` USE-flag for the package gui-apps/nwg. Then install the meta package gui-apps/nwg with `sudo emerge -a gui-apps/nwg`. This will pull in all the dependencies of nwg-shell like nwg-panel, nwg-drawer... But be aware the nwg project has more to offer which is not a hard dependency of nwg-shell but can be installed additionally.  
 5. Run the nwg installer `nwg-shell-installer -a` to update the configs in the users repository
+6. Reboot the system
+
+Note that gui-apps/nwg can only be installed for sway or hyprland. However, if it installed for hyprland it just pulls in gui-apps/nwg-dock-hyprland instead of gui-apps/nwg-dock. If nwg-shell should be used with both, sway and hyprland, do not set the hyprland USE-flag for gui-apps/nwg and install gui-apps/nwg-dock-hyprland` manually using `sudo emerge -a gui-apps/nwg-dock-hyprland`. 
 
 Further information on how to setup [sway](https://wiki.gentoo.org/wiki/Sway) or [hyprland](https://wiki.gentoo.org/wiki/Hyprland) on Gentoo is available in the respective pages in the Gentoo wiki. 
 
