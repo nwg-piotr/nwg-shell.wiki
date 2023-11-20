@@ -80,7 +80,7 @@ nwg-shell and its subprojects are available in Gentoo's user repository [GURU](h
 5. Run the nwg installer `nwg-shell-installer -a` to update the configs in the users repository
 6. Reboot the system
 
-Note that gui-apps/nwg can only be installed for sway or hyprland. However, if it installed for hyprland it just pulls in gui-apps/nwg-dock-hyprland instead of gui-apps/nwg-dock. If nwg-shell should be used with both, sway and hyprland, do not set the hyprland USE-flag for gui-apps/nwg and install gui-apps/nwg-dock-hyprland` manually using `sudo emerge -a gui-apps/nwg-dock-hyprland`. 
+Note that gui-apps/nwg can only be installed for sway or hyprland. However, if it is installed for hyprland, it just pulls in gui-apps/nwg-dock-hyprland instead of gui-apps/nwg-dock. If nwg-shell should be used with both, sway and hyprland, do not set the hyprland USE-flag for gui-apps/nwg and install gui-apps/nwg-dock-hyprland` manually using `sudo emerge -a gui-apps/nwg-dock-hyprland`. 
 
 Further information on how to setup [sway](https://wiki.gentoo.org/wiki/Sway) or [hyprland](https://wiki.gentoo.org/wiki/Hyprland) on Gentoo is available in the respective pages in the Gentoo wiki. 
 
