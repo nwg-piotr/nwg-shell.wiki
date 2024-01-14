@@ -1,8 +1,10 @@
 # Arch Linux
 
+You may set up Arch Linux with sway, Hyprland and nwg-shell from scratch by installing from the [nwg-iso](https://github.com/nwg-piotr/nwg-iso).
+
 [![Download nwg-iso](https://a.fsdn.com/con/app/sf-download-button)](https://sourceforge.net/projects/nwg-iso)
 
-New: Arch Linux iso with nwg-shell included. You may set up Arch Linux with nwg-shell from scratch by installing from the [nwg-iso](https://github.com/nwg-piotr/nwg-iso). Or just do everything the old way, by following the steps below.
+Or you can just do everything the old way, by following the steps below.
 
 _NOTE: this guide does not cover all the Arch Linux installation and post-installation steps. That's why we have the [Arch Wiki](https://wiki.archlinux.org/)._
 
