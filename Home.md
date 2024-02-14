@@ -1,5 +1,7 @@
 # Arch Linux
 
+<a href="https://liberapay.com/nwg/donate"><img alt="Donate using Liberapay" src="https://liberapay.com/assets/widgets/donate.svg"></a>
+
 __You may set up Arch Linux with sway, Hyprland and nwg-shell from scratch by installing from the [nwg-iso](https://github.com/nwg-piotr/nwg-iso).__
 
 [![Download nwg-iso](https://a.fsdn.com/con/app/sf-download-button)](https://sourceforge.net/projects/nwg-iso)
