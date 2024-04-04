@@ -88,44 +88,6 @@ Note that gui-apps/nwg can only be installed for sway or hyprland. However, if i
 
 Further information on how to setup [sway](https://wiki.gentoo.org/wiki/Sway) or [hyprland](https://wiki.gentoo.org/wiki/Hyprland) on Gentoo is available in the respective pages in the Gentoo wiki. 
 
-# thesaigoneer-sericea-nwg:
-
-The saigoneer-sericea-nwg docker image is a personal take on Sericea (immutable Fedora Sway), where I have added some cli tools (i.e fastfetch, btop, mc etc), some applications (nemo, pamixer & lsd) and where I have pruned the original base image. Most importantly it includes the great nwg-shell!
-
-## Installation
-
-To rebase an existing Silverblue/Kinoite/Sericea installation to the latest build:
-
-- First rebase to the unsigned image, to get the proper signing keys and policies installed (Super+Return to enter the terminal):
-  ```
-  sudo rpm-ostree rebase ostree-unverified-registry:ghcr.io/thesaigoneer-sericea/thesaigoneer-sericea:latest
-  ```
-- Reboot to complete the rebase:
-  ```
-  systemctl reboot
-  ```
-- Sign in the SDDM login screen with your username and password.
-
-- Then rebase to the signed image, (Super+Return to enter the terminal):
-  ```
-  sudo rpm-ostree rebase ostree-image-signed:docker://ghcr.io/thesaigoneer-sericea/thesaigoneer-sericea:latest
-  ```
-- Reboot again to complete the installation
-  ```
-  systemctl reboot
-  ```
-
-After that reboot login, press Super+Return to enter the terminal and type: 
-
-```
-nwg-shell-installer -a
-```
-- Press Enter, complete installation and type sway to enter your nwg session.
-
-The next you boot and enter your credentials into SDDM you will be taken to the nwg-shell environment straight away.
-
-More information at https://github.com/thesaigoneer-sericea/thesaigoneer-sericea/blob/live/README.md
-
 # Slackware
 ## Slackware 15.0 (x86, x86_64)
 1. Download the [nwg-shell](https://slackbuilds.org/repository/15.0/desktop/nwg-shell/) scripts manually or use a TUI tool such as `sbopkg` or `sboui` to auto-install deps from [SBo](https://slackbuilds.org).
