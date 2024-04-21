@@ -21,6 +21,8 @@ _NOTE: this guide does not cover all the Arch Linux installation and post-instal
 7. **Reboot** & and login as the user you created.
 8. Run the [installer script](https://github.com/nwg-piotr/nwg-shell/blob/main/install/arch.sh). It will perform further installation steps for you. It will also ask whether to install Hyprland.
 
+_NOTE: This script overwrites `hyprland.conf` in `~/.config/hypr/`. Use `cp ~/.config/hypr/hyprland.conf ~/.config/hypr/hyprland.conf.bac` to make a quick backup if you already have a hyprland config._
+
 ```bash
 wget https://raw.github.com/nwg-piotr/nwg-shell/main/install/arch.sh && chmod u+x arch.sh && ./arch.sh && rm arch.sh
 ```
