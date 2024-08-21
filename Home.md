@@ -5,7 +5,7 @@
 ## The Arch way, almost
 
 1. Install Arch Linux whatever way you want. You may e.g. use [archinstall](https://wiki.archlinux.org/title/Archinstall) `Minimal` profile. Make sure you installed audio (pipewire or pulseaudio). For network configuration use NetworkManager.
-2. Follow the instructions on the [Nwg-shell Arch Wiki page](https://wiki.archlinux.org/title/Nwg-shell).
+2. Follow the instructions on the [nwg-shell Arch Wiki page](https://wiki.archlinux.org/title/Nwg-shell).
 
 _NOTE: as all the shell packages are now in the Arch [Extra] repository, we only use pacman by default. However, the update notifier applet is capable of using [baph](https://aur.archlinux.org/packages/baph) or [yay](https://aur.archlinux.org/packages/yay) AUR helpers instead, if you install one of them._
 
