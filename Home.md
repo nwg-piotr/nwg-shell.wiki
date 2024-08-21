@@ -1,41 +1,21 @@
-# Arch Linux
-
 <a href="https://liberapay.com/nwg/donate"><img alt="Donate using Liberapay" src="https://liberapay.com/assets/widgets/donate.svg"></a>
 
-__You may set up Arch Linux with sway, Hyprland and nwg-shell from scratch by installing from the [nwg-iso](https://github.com/nwg-piotr/nwg-iso).__
+# Arch Linux
+
+## The Arch way, almost
+
+1. Install Arch Linux whatever way you want. You may e.g. use [archinstall](https://wiki.archlinux.org/title/Archinstall) `Minimal` profile. Make sure you installed audio (pipewire or pulseaudio). For network configuration use NetworkManager.
+2. Follow the instructions on the [Nwg-shell Arch Wiki page](https://wiki.archlinux.org/title/Nwg-shell).
+
+_NOTE: as all the shell packages are now in the Arch [Extra] repository, we only use pacman by default. However, the update notifier applet is capable of using [baph](https://aur.archlinux.org/packages/baph) or [yay](https://aur.archlinux.org/packages/yay) AUR helpers instead, if you install one of them._
+
+## nwg-iso
+
+If you'd like to see a working system before any installation, use [nwg-iso](https://github.com/nwg-piotr/nwg-iso). This is a live iso, that also contains an installer based on the archinstall library.
+
+_WARNING: all versions up to nwg-live-2024.08.06 are out of date, as nwg-shell has been migrated to [Extra] on September, 21st. Please wait for a new build._
 
 [![Download nwg-iso](https://a.fsdn.com/con/app/sf-download-button)](https://sourceforge.net/projects/nwg-iso)
-
-Or you can just do everything the old way, by following the steps below.
-
-_NOTE: this guide does not cover all the Arch Linux installation and post-installation steps. That's why we have the [Arch Wiki](https://wiki.archlinux.org/)._
-
-## Install Arch Linux
-
-1. [Download](https://archlinux.org/download) Arch Linux ISO, boot from it.
-2. Run [guided installation](https://wiki.archlinux.org/title/Archinstall) with `archinstall`.
-3. Select profile -> Minimal.
-4. Select audio -> pipewire or pulseaudio.
-5. Additional packages -> install `wget`.
-6. Configure network -> Use NetworkManager.
-7. **Reboot** & and login as the user you created.
-8. Run the [installer script](https://github.com/nwg-piotr/nwg-shell/blob/main/install/arch.sh). It will perform further installation steps for you. It will also ask whether to install Hyprland.
-
-_NOTE: This script overwrites `hyprland.conf` in `~/.config/hypr/`. Use `cp ~/.config/hypr/hyprland.conf ~/.config/hypr/hyprland.conf.bac` to make a quick backup if you already have a hyprland config._
-
-```bash
-wget https://raw.github.com/nwg-piotr/nwg-shell/main/install/arch.sh && chmod u+x arch.sh && ./arch.sh && rm arch.sh
-```
-
-9. Reboot. Type `sway` (or `Hyprland`, if you installed Hyprland support) at the command prompt. You should see the nwg-shell settings window now:
-
-![image](https://user-images.githubusercontent.com/20579136/216204413-ee60407c-1be1-412e-bbec-bb1e71e807da.png)
-
-10. Check the settings, e.g. your location, keyboard layout, applications. **Don't forget to press the "Apply" button**, or your text editor, file manager and web browser key bindings won't work.
-
-_NOTE: To speed up updates, you may want to install `go` and `python-wheel` (build dependencies) on your system._
-
-_NOTE: You may use whatever AUR helper you like, but the Arch update tray notifier relies on [baph](https://bitbucket.org/natemaia/baph/src/master/) by Nate Maia. Baph is cool, anyway._
 
 # Fedora
 
