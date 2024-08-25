@@ -13,8 +13,6 @@ _NOTE: as all the shell packages are now in the Arch [Extra] repository, we only
 
 If you'd like to see a working system before any installation, use [nwg-iso](https://github.com/nwg-piotr/nwg-iso). This is a live iso, that also contains an installer based on the archinstall library.
 
-_WARNING: all versions up to nwg-live-2024.08.06 are out of date, as nwg-shell has been migrated to [Extra] on August, 21st. Please wait for a new build._
-
 [![Download nwg-iso](https://a.fsdn.com/con/app/sf-download-button)](https://sourceforge.net/projects/nwg-iso)
 
 # Fedora
