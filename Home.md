@@ -77,13 +77,20 @@ Further information on how to setup [sway](https://wiki.gentoo.org/wiki/Sway) or
 5. Execute `sway` to load nwg-shell.
 
 ## Slackware64-current (x86_64-development)
-1. Download & install [slackpkg+](http://slakfinder.org/slackpkg+.html) to add custom repositories to the distro.
+1. Download & install [slackpkg+](https://slackware.nl/slackpkgplus/) to add custom repositories to the distro.
 2. Edit `/etc/slackpkg/slackpkgplus.conf` adding this information to the configuration file:
 `MIRRORPLUS['nwg-shell']=https://slackware.lngn.net/pub/x86_64/slackware64-current/nwg-shell/` also ensure you add `nwg-shell` to the `PKGS_PRIORITY` and `REPOPLUS` fields.
 3. Run `slackpkg update && slackpkg install nwg-shell` as `root`. This will install binary packages (you will not have to build anything).
 4. Then follow Steps 2-5 for **Slackware 15.0** above.
 
-[Work in progress](https://github.com/mac-a-r0ni/nwg-shell_slackbuilds) by [mac-a-r0ni](https://github.com/mac-a-r0ni).
+## Slackwareaarch64-current (aarch64-development)
+1. Download & install [slackpkg+](https://slackware.nl/slackpkgplus/) to add custom repositories to the distro.
+2. Edit `/etc/slackpkg/slackpkgplus.conf` adding this information to the configuration file:
+`MIRRORPLUS['nwg-shell']=https://slackware.lngn.net/pub/aarch64/slackwareaarch64-current/nwg-shell/` also ensure you add `nwg-shell` to the `PKGS_PRIORITY` and `REPOPLUS` fields.
+3. Run `slackpkg update && slackpkg install nwg-shell` as `root`. This will install binary packages (you will not have to build anything).
+4. Then follow Steps 2-5 for **Slackware 15.0** above.
+
+[Development/WIP repo](https://github.com/mac-a-r0ni/nwg-shell_slackbuilds) by [mac-a-r0ni](https://github.com/mac-a-r0ni).
 
 # Venom
 
