@@ -55,6 +55,10 @@ wget https://raw.github.com/nwg-piotr/nwg-shell/main/install/fedora-ostree.sh &&
 ```
 5. Reboot the system
 
+# Idefix Saigon
+Idefix Saigon is nwg-shell for Sway and Hyprland on the Sway Atomic spin of the Universal Blue project. The Universal Blue project (https://universal-blue.org/) provides a number of excellent cloud images to start off with. They include codecs, printing support, homebrew for all your cli wishes, distrobox etc. out of the box. For this spin I've used the Sway image of Universal Blue and build on top of that.
+A big thanks to https://github.com/kuba3351 who puts nwg-shell in COPR repos so I could apply it to this spin! Find the image and install instructions at https://github.com/thesaigoneer/idefix-saigon
+
 # Gentoo
 nwg-shell and its subprojects are available in Gentoo's user repository [GURU](https://wiki.gentoo.org/wiki/Project:GURU). 
 1. Add the GURU to the systems package repositories with `sudo eselect repository enable guru` 
